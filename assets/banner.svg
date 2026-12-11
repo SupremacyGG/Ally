@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="0%" r="70%"><stop offset="0" stop-color="#7a88ff" stop-opacity=".45"/><stop offset="1" stop-color="#7a88ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="85%" cy="100%" r="50%"><stop offset="0" stop-color="#b06cff" stop-opacity=".18"/><stop offset="1" stop-color="#b06cff" stop-opacity="0"/></radialGradient>
+    <style>
+      .t{font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-weight:800;fill:#f7f8fa}
+      .s{font-family:'DM Sans','Segoe UI',Arial,sans-serif;fill:#9a9fa9}
+      .k{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;fill:#7a88ff;letter-spacing:4px}
+      .eye{fill:#fff;transform-box:fill-box;transform-origin:center;animation:b 5s infinite}
+      @keyframes b{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="#0a0a0d"/>
+  <rect width="1200" height="420" rx="28" fill="url(#g)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#g2)"/>
+  <rect x=".5" y=".5" width="1199" height="419" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <path d="M520 0h160v48a30 30 0 0 1-30 30H550a30 30 0 0 1-30-30z" fill="#000" stroke="#ffffff" stroke-opacity=".12"/>
+  <rect class="eye" x="583" y="22" width="10" height="22" rx="5"/>
+  <rect class="eye" x="607" y="22" width="10" height="22" rx="5"/>
+  <circle cx="652" cy="33" r="3" fill="#ffffff" fill-opacity=".18"/>
+  <text x="600" y="150" text-anchor="middle" class="k" font-size="15">ASSISTENTE DE IA PARA WINDOWS</text>
+  <text x="600" y="232" text-anchor="middle" class="t" font-size="84" letter-spacing="-2">Supremacy Ally</text>
+  <text x="600" y="282" text-anchor="middle" class="s" font-size="24">Ele vive no topo da sua tela. Você fala, ele faz.</text>
+  <g font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">
+    <rect x="345" y="324" width="150" height="38" rx="19" fill="#16161b" stroke="#ffffff" stroke-opacity=".08"/><text x="420" y="348" text-anchor="middle" fill="#f7f8fa">🎙️ Voz</text>
+    <rect x="510" y="324" width="180" height="38" rx="19" fill="#16161b" stroke="#ffffff" stroke-opacity=".08"/><text x="600" y="348" text-anchor="middle" fill="#f7f8fa">🤖 Agentes de IA</text>
+    <rect x="705" y="324" width="150" height="38" rx="19" fill="#16161b" stroke="#ffffff" stroke-opacity=".08"/><text x="780" y="348" text-anchor="middle" fill="#f7f8fa">🎮 Modo Jogo</text>
+  </g>
+</svg>
