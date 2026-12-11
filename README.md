@@ -22,6 +22,28 @@ O **Supremacy Ally** é um assistente de IA que mora no topo da sua tela, como u
 
 Sem abrir navegador, sem trocar de janela: **você fala, ele faz.**
 
+<div align="center">
+<img src="assets/ally-olhos.gif" alt="Os olhos do Ally reagindo" width="420">
+<br><sub>Ele pisca, olha para você e reage ao que você diz.</sub>
+</div>
+
+<br>
+
+## 🎬 Veja o Ally em ação
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/ally-voz.gif" alt="Ally ouvindo, pensando e respondendo" width="100%">
+<br><b>Você fala, ele entende</b><br><sub>Ouvindo → pensando → respondendo, tudo na ilha.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/ally-painel.gif" alt="Painel do Ally abrindo" width="100%">
+<br><b>Um toque e o painel abre</b><br><sub>Chat, chamada e atalhos sem sair do que você está fazendo.</sub>
+</td>
+</tr>
+</table>
+
 <br>
 
 ## ✨ O que ele faz
