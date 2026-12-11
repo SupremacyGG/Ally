@@ -1,0 +1,63 @@
+<div align="center">
+
+# 📜 Termos de Uso — Supremacy Ally (Beta)
+
+<sub>Última atualização: dezembro de 2026</sub>
+
+</div>
+
+Ao instalar ou usar o **Supremacy Ally**, você concorda com estes termos. Leia com atenção: eles são curtos e diretos.
+
+---
+
+## 1. O que é o Ally
+
+O Supremacy Ally é um assistente de IA para Windows. Ele conversa por texto e voz e pode **abrir apps, controlar janelas, mexer em arquivos das pastas que você liberar e executar ações no seu PC**, sempre dentro das permissões que você definir.
+
+## 2. Beta fechada
+
+- O Ally está em **fase beta**: pode ter bugs, mudar sem aviso, ficar instável ou ter recursos removidos.
+- O acesso é liberado por **código de convite** ou por um **plano Supremacy elegível** (VIP Gold ou superior).
+- Cada convite libera **um computador**, é **pessoal e intransferível**, e pode ser revogado em caso de abuso, revenda ou compartilhamento.
+- A beta pode ser encerrada a qualquer momento. Ao final, o acesso pode passar a depender de uma versão nova ou de um plano.
+
+## 3. Suas responsabilidades
+
+- Você é responsável pelas **ações que pede** e pelas **permissões que concede**.
+- Ações de risco (apagar arquivos, executar comandos, mexer em configurações) **pedem confirmação** antes de acontecer. Leia antes de aprovar.
+- Faça **backup** dos arquivos importantes antes de dar ao Ally acesso de escrita a uma pasta.
+- Não use o Ally para atividades ilegais, para violar direitos de terceiros, para burlar sistemas de segurança ou para enviar spam.
+
+## 4. Respostas da IA
+
+As respostas são geradas por modelos de inteligência artificial e **podem conter erros**. Confira informações importantes (saúde, finanças, assuntos jurídicos e afins) antes de agir com base nelas.
+
+## 5. Planos, limites e créditos
+
+Quem usa o Ally pela conta Supremacy segue os **limites e créditos do próprio plano**. Os planos são regidos pelos termos do site [supremacyhub.site](https://supremacyhub.site).
+
+## 6. Serviços de terceiros
+
+Ao usar provedores externos (de IA, voz ou integrações), você também está sujeito aos **termos e políticas desses provedores**. A Supremacy não controla esses serviços.
+
+## 7. Propriedade intelectual
+
+O Ally, sua marca, visual e código pertencem à Supremacy. É proibido **copiar, modificar, descompilar, fazer engenharia reversa** ou redistribuir o app sem autorização. O que você cria com a ajuda do Ally é seu.
+
+## 8. Garantia e responsabilidade
+
+O Ally é fornecido **"como está"**, especialmente durante a beta. Na medida permitida pela lei, a Supremacy não se responsabiliza por perdas de dados, danos indiretos ou prejuízos decorrentes do uso do app ou de ações que você aprovou.
+
+## 9. Privacidade
+
+O tratamento dos seus dados está descrito na **[Política de Privacidade](PRIVACY.md)**.
+
+## 10. Mudanças e contato
+
+Estes termos podem ser atualizados em novas versões. Dúvidas, sugestões ou denúncias: [Discord da Supremacy](https://supremacyhub.site) ou [issues do repositório](https://github.com/SupremacyGG/Ally/issues).
+
+Estes termos seguem as leis da República Federativa do Brasil.
+
+---
+
+<div align="center"><sub>Veja também a <a href="PRIVACY.md">Política de Privacidade</a> · <a href="README.md">Voltar ao início</a></sub></div>

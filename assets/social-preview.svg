@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="0%" r="75%"><stop offset="0" stop-color="#7a88ff" stop-opacity=".55"/><stop offset="1" stop-color="#7a88ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="100%" cy="100%" r="60%"><stop offset="0" stop-color="#b06cff" stop-opacity=".22"/><stop offset="1" stop-color="#b06cff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3" cx="0%" cy="100%" r="55%"><stop offset="0" stop-color="#5b4eb5" stop-opacity=".25"/><stop offset="1" stop-color="#5b4eb5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#0a0a0d"/>
+  <rect width="1280" height="640" fill="url(#g)"/><rect width="1280" height="640" fill="url(#g2)"/><rect width="1280" height="640" fill="url(#g3)"/>
+  <path d="M500 0h280v86a46 46 0 0 1-46 46H546a46 46 0 0 1-46-46z" fill="#000" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="606" y="38" width="22" height="46" rx="11" fill="#fff"/>
+  <rect x="652" y="38" width="22" height="46" rx="11" fill="#fff"/>
+  <circle cx="740" cy="61" r="5" fill="#fff" fill-opacity=".2"/>
+  <text x="640" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="6" fill="#9aa6ff">ASSISTENTE DE IA PARA WINDOWS</text>
+  <text x="640" y="372" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="120" letter-spacing="-3" fill="#f7f8fa">Supremacy Ally</text>
+  <text x="640" y="440" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a9adb8">Ele vive no topo da sua tela. Você fala, ele faz.</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#f7f8fa">
+    <rect x="270" y="500" width="170" height="52" rx="26" fill="#16161b" stroke="#fff" stroke-opacity=".1"/><text x="355" y="533" text-anchor="middle">Voz</text>
+    <rect x="456" y="500" width="170" height="52" rx="26" fill="#16161b" stroke="#fff" stroke-opacity=".1"/><text x="541" y="533" text-anchor="middle">Agentes</text>
+    <rect x="642" y="500" width="170" height="52" rx="26" fill="#16161b" stroke="#fff" stroke-opacity=".1"/><text x="727" y="533" text-anchor="middle">Rotinas</text>
+    <rect x="828" y="500" width="182" height="52" rx="26" fill="#7a88ff"/><text x="919" y="533" text-anchor="middle" fill="#fff">Beta fechada</text>
+  </g>
+</svg>
