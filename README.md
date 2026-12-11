@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Supremacy Ally" width="100%">
+<img src="assets/banner.svg?v=2" alt="Supremacy Ally" width="100%">
 
 <br>
 
