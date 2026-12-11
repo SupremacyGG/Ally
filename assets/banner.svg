@@ -1,29 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
   <defs>
-    <radialGradient id="g" cx="50%" cy="0%" r="70%"><stop offset="0" stop-color="#7a88ff" stop-opacity=".45"/><stop offset="1" stop-color="#7a88ff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx="85%" cy="100%" r="50%"><stop offset="0" stop-color="#b06cff" stop-opacity=".18"/><stop offset="1" stop-color="#b06cff" stop-opacity="0"/></radialGradient>
-    <style>
-      .t{font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-weight:800;fill:#f7f8fa}
-      .s{font-family:'DM Sans','Segoe UI',Arial,sans-serif;fill:#9a9fa9}
-      .k{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;fill:#7a88ff;letter-spacing:4px}
-      .eye{fill:#fff;transform-box:fill-box;transform-origin:center;animation:b 5s infinite}
-      @keyframes b{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
-    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0b1a"/><stop offset=".55" stop-color="#090812"/><stop offset="1" stop-color="#120b22"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="6%" r="62%">
+      <stop offset="0" stop-color="#7a88ff" stop-opacity=".62"/><stop offset=".45" stop-color="#5b4eb5" stop-opacity=".22"/><stop offset="1" stop-color="#5b4eb5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurL" cx="8%" cy="92%" r="48%"><stop offset="0" stop-color="#3b5bff" stop-opacity=".28"/><stop offset="1" stop-color="#3b5bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aurR" cx="94%" cy="88%" r="50%"><stop offset="0" stop-color="#b06cff" stop-opacity=".30"/><stop offset="1" stop-color="#b06cff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="1"/></pattern>
+    <radialGradient id="gridFade" cx="50%" cy="30%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="gm"><rect width="1280" height="640" fill="url(#gridFade)"/></mask>
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9ccff"/></linearGradient>
+    <linearGradient id="notchEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#9aa6ff" stop-opacity=".55"/></linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
   </defs>
-  <rect width="1200" height="420" rx="28" fill="#0a0a0d"/>
-  <rect width="1200" height="420" rx="28" fill="url(#g)"/>
-  <rect width="1200" height="420" rx="28" fill="url(#g2)"/>
-  <rect x=".5" y=".5" width="1199" height="419" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
-  <path d="M520 0h160v48a30 30 0 0 1-30 30H550a30 30 0 0 1-30-30z" fill="#000" stroke="#ffffff" stroke-opacity=".12"/>
-  <rect class="eye" x="583" y="22" width="10" height="22" rx="5"/>
-  <rect class="eye" x="607" y="22" width="10" height="22" rx="5"/>
-  <circle cx="652" cy="33" r="3" fill="#ffffff" fill-opacity=".18"/>
-  <text x="600" y="150" text-anchor="middle" class="k" font-size="15">ASSISTENTE DE IA PARA WINDOWS</text>
-  <text x="600" y="232" text-anchor="middle" class="t" font-size="84" letter-spacing="-2">Supremacy Ally</text>
-  <text x="600" y="282" text-anchor="middle" class="s" font-size="24">Ele vive no topo da sua tela. Você fala, ele faz.</text>
-  <g font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">
-    <rect x="345" y="324" width="150" height="38" rx="19" fill="#16161b" stroke="#ffffff" stroke-opacity=".08"/><text x="420" y="348" text-anchor="middle" fill="#f7f8fa">🎙️ Voz</text>
-    <rect x="510" y="324" width="180" height="38" rx="19" fill="#16161b" stroke="#ffffff" stroke-opacity=".08"/><text x="600" y="348" text-anchor="middle" fill="#f7f8fa">🤖 Agentes de IA</text>
-    <rect x="705" y="324" width="150" height="38" rx="19" fill="#16161b" stroke="#ffffff" stroke-opacity=".08"/><text x="780" y="348" text-anchor="middle" fill="#f7f8fa">🎮 Modo Jogo</text>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#aurL)"/>
+  <rect width="1280" height="640" fill="url(#aurR)"/>
+  <rect width="1280" height="640" fill="url(#grid)" mask="url(#gm)"/>
+  <rect width="1280" height="640" fill="url(#halo)"/>
+  <ellipse cx="640" cy="90" rx="190" ry="60" fill="#7a88ff" opacity=".35" filter="url(#soft)">
+    <animate attributeName="opacity" values=".25;.45;.25" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+  <rect width="1280" height="640" filter="url(#noise)"/>
+  <rect width="1280" height="640" fill="url(#vig)"/>
+
+  <!-- ilha -->
+  <path d="M488 0h304v96a50 50 0 0 1-50 50H538a50 50 0 0 1-50-50z" fill="#000"/>
+  <path d="M488 0v96a50 50 0 0 0 50 50h204a50 50 0 0 0 50-50V0" fill="none" stroke="url(#notchEdge)" stroke-width="2"/>
+  <circle cx="752" cy="70" r="5" fill="#fff" fill-opacity=".18"/>
+
+  <!-- olhos: olham para os lados, piscam e sorriem -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" calcMode="spline"
+      keyTimes="0;.1;.22;.32;.44;.54;.66;1" values="0 0;0 0;-16 2;-16 2;14 -2;14 -2;0 0;0 0"
+      keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1"/>
+    <g>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;.7;.72;.9;.92;1" values="1;1;0;0;1;1"/>
+      <rect x="606" y="46" width="24" height="50" rx="12" fill="#fff">
+        <animate attributeName="height" dur="9s" repeatCount="indefinite" keyTimes="0;.06;.075;.09;.38;.395;.41;.6;.615;.63;1" values="50;50;5;50;50;5;50;50;5;50;50"/>
+        <animate attributeName="y" dur="9s" repeatCount="indefinite" keyTimes="0;.06;.075;.09;.38;.395;.41;.6;.615;.63;1" values="46;46;68;46;46;68;46;46;68;46;46"/>
+      </rect>
+      <rect x="650" y="46" width="24" height="50" rx="12" fill="#fff">
+        <animate attributeName="height" dur="9s" repeatCount="indefinite" keyTimes="0;.06;.075;.09;.38;.395;.41;.6;.615;.63;1" values="50;50;5;50;50;5;50;50;5;50;50"/>
+        <animate attributeName="y" dur="9s" repeatCount="indefinite" keyTimes="0;.06;.075;.09;.38;.395;.41;.6;.615;.63;1" values="46;46;68;46;46;68;46;46;68;46;46"/>
+      </rect>
+    </g>
+    <!-- feliz ^ ^ -->
+    <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0">
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;.7;.72;.9;.92;1" values="0;0;1;1;0;0"/>
+      <path d="M603 78q15-22 30 0"/><path d="M647 78q15-22 30 0"/>
+      <circle cx="600" cy="92" r="6" fill="#ff9ec7" stroke="none" opacity=".7"/><circle cx="680" cy="92" r="6" fill="#ff9ec7" stroke="none" opacity=".7"/>
+    </g>
+  </g>
+
+  <!-- textos -->
+  <text x="640" y="262" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="7" fill="#9aa6ff">ASSISTENTE DE IA PARA WINDOWS</text>
+  <text x="640" y="370" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="800" font-size="118" letter-spacing="-3" fill="url(#title)">Supremacy Ally</text>
+  <text x="640" y="430" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="#a9adc4">Ele vive no topo da sua tela. Você fala, ele faz.</text>
+
+  <!-- chips com ícones vetoriais -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="600" fill="#f2f3fa">
+    <g transform="translate(330 492)">
+      <rect width="190" height="54" rx="27" fill="#ffffff" fill-opacity=".05" stroke="#fff" stroke-opacity=".12"/>
+      <g transform="translate(28 15) scale(1)" fill="none" stroke="#9aa6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/>
+      </g>
+      <text x="66" y="34">Voz</text>
+    </g>
+    <g transform="translate(540 492)">
+      <rect width="200" height="54" rx="27" fill="#ffffff" fill-opacity=".05" stroke="#fff" stroke-opacity=".12"/>
+      <g transform="translate(28 15)" fill="none" stroke="#9aa6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>
+      </g>
+      <text x="66" y="34">Agentes</text>
+    </g>
+    <g transform="translate(760 492)">
+      <rect width="190" height="54" rx="27" fill="#ffffff" fill-opacity=".05" stroke="#fff" stroke-opacity=".12"/>
+      <g transform="translate(28 15)" fill="none" stroke="#9aa6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 11h4"/><path d="M8 9v4"/><path d="M15 12h.01"/><path d="M18 10h.01"/>
+        <path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59C2.6 9.42 2 14.46 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.41-1.41A2 2 0 0 1 9.83 16h4.34a2 2 0 0 1 1.41.59L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.55-.6-6.58-.69-7.26A4 4 0 0 0 17.32 5Z"/>
+      </g>
+      <text x="66" y="34">Modo Jogo</text>
+    </g>
   </g>
 </svg>
