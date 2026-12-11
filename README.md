@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://github.com/SupremacyGG/Ally/releases/latest"><img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS-7a88ff?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar para Windows" height="44"></a>
+<a href="https://github.com/SupremacyGG/Ally/releases/latest/download/Supremacy.Ally.Setup.exe"><img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS-7a88ff?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar para Windows" height="44"></a>
 
 <br><br>
 
