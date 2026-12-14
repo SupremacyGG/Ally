@@ -34,6 +34,22 @@ Sem abrir navegador, sem trocar de janela: **você fala, ele faz.**
 
 <br>
 
+## 🫧 O mascote do Ally
+
+Na primeira vez que você abre o app, um Ally em 3D aparece flutuando pela tela e apresenta cada área: ele acena, viaja até o item, aponta com as mãozinhas, gesticula enquanto fala e comemora no fim. Ele pode falar com voz, se você quiser.
+
+Dá para escolher o formato dele em **Configurações**: **risole** (o padrão, igual à logo) ou **bolinha**.
+
+<div align="center">
+<img src="assets/ally-mascote-dark.gif" alt="O mascote do Ally nos formatos risole e bolinha, no tema escuro" width="600">
+<br><sub>Risole e bolinha, no tema escuro</sub>
+<br><br>
+<img src="assets/ally-mascote-light.gif" alt="O mascote do Ally nos formatos risole e bolinha, no tema claro" width="600">
+<br><sub>E no tema claro</sub>
+</div>
+
+<br>
+
 ## 🎬 Veja em ação
 
 <table>
