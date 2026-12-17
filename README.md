@@ -28,10 +28,7 @@
 
 O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, ele mora numa ilha discreta no topo da tela. No Android, ele vai junto no seu bolso. Você chama e ele **conversa, pesquisa, organiza o seu dia e executa tarefas no seu PC**.
 
-<div align="center">
-<img src="assets/ally-apresentacao.gif" alt="Apresentação do Supremacy Ally: ilha, tradutor ao vivo, tutor, Cérebro, Clipboard IA, Ally Connect e Ally Mobile" width="820">
-<br><sub>🔊 <a href="https://github.com/SupremacyGG/Ally/raw/main/assets/ally-apresentacao.mp4">Baixar com narração</a> (1 min 29 s)</sub>
-</div>
+https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 
 <br>
 
