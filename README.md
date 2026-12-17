@@ -10,12 +10,13 @@
 
 <img src="https://img.shields.io/badge/status-beta_fechada-7a88ff?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Windows-10_|_11_(64_bits)-f7f8fa?style=flat-square&labelColor=16161b">
-<img src="https://img.shields.io/badge/idioma-português-5cc48c?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/Android-em_testes-5cc48c?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/idiomas-PT_|_EN_|_ES_|_RU-f7f8fa?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/IA-nuvem_ou_local-ebb24d?style=flat-square&labelColor=16161b">
 
 <br><br>
 
-**[Recursos](#-o-que-o-ally-faz)** · **[Instalar](#-instalação)** · **[Entrar na beta](#-como-entrar-na-beta)** · **[Primeiros passos](#-primeiros-passos)** · **[FAQ](#-perguntas-frequentes)** · **[Problemas](#-solução-de-problemas)** · **[Privacidade](PRIVACY.md)** · **[Termos](TERMS.md)**
+**[Novidades](#-novidades)** · **[Recursos](#-o-que-o-ally-faz)** · **[No celular](#-ally-mobile)** · **[Instalar](#-instalação)** · **[Entrar na beta](#-como-entrar-na-beta)** · **[Primeiros passos](#-primeiros-passos)** · **[FAQ](#-perguntas-frequentes)** · **[Problemas](#-solução-de-problemas)** · **[Privacidade](PRIVACY.md)** · **[Termos](TERMS.md)**
 
 </div>
 
@@ -31,6 +32,33 @@ Sem abrir navegador, sem trocar de janela: **você fala, ele faz.**
 <img src="assets/ally-olhos.gif" alt="Os olhos do Ally reagindo" width="440">
 <br><sub>Ele pisca, olha para o cursor e reage ao que você diz: carinho, orgulho, surpresa…</sub>
 </div>
+
+<br>
+
+## 🆕 Novidades
+
+O que chega na versão 0.9.7 e no aplicativo de celular.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/pet-janelas.gif" alt="O Pet Ally andando na barra de tarefas e pulando em cima das janelas" width="100%">
+<br><b>Um pet que mora na sua tela</b><br><sub>Ele anda na barra de tarefas, sobe nas janelas abertas e acompanha quando você arrasta uma.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/ally-connect.png" alt="Área do Ally Connect nas configurações" width="100%">
+<br><b>Ally Connect</b><br><sub>O celular conversa com o PC depois de ler um código. Para usar fora de casa, é só ligar um botão.</sub>
+</td>
+</tr>
+</table>
+
+- 📱 **Ally Mobile:** o Ally inteiro no Android, sozinho ou junto com o seu PC. [Veja abaixo](#-ally-mobile).
+- 📋 **Clipboard IA:** guarda os textos e prints que você copia. Fixe o que importa; o resto some sozinho em 5 dias. Senhas e chaves ficam de fora.
+- 👀 **Olhos com vida própria:** cada par pisca, olha e se mexe no seu ritmo, sem repetir o do lado.
+- 🌐 **Tradutor e Notekeeper renovados:** entendem melhor a fala, com reconhecimento offline quando o Parakeet está instalado.
+- 💡 **Luzes do PC:** peça uma cor para as ventoinhas e os LEDs (com o OpenRGB).
+- ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
+- 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
 <br>
 
@@ -64,6 +92,12 @@ Dá para escolher o formato dele em **Configurações**: **risole** (o padrão, 
 </td>
 </tr>
 </table>
+
+<div align="center">
+<br>
+<img src="assets/pc-areas.gif" alt="Tradutor, Notekeeper, Tutor, Agentes, Cérebro e Pet no painel do Ally" width="820">
+<br><sub>Tradutor, Notekeeper, Tutor, Agentes, Cérebro e Pet, tudo no mesmo painel</sub>
+</div>
 
 <br>
 
@@ -106,8 +140,51 @@ Copiloto e HUD in-game, clipador, monitor do PC (CPU, GPU, memória) e traduçã
 ### 🧰 Ferramentas do PC
 Launcher de apps, clipboard com IA, snippets, teleprompter, timer de horas faturáveis, radar de mercado, caixa de ferramentas para devs e controle de janelas, tudo **dentro das permissões que você liberar**.
 
+### 🎓 Para aprender e registrar
+- **Tutor:** cursos de idiomas e matérias com lições, nota e revisão;
+- **Notekeeper:** ouve a reunião e entrega resumo, decisões e tarefas;
+- **Tradutor ao vivo:** legenda na ilha o que os outros falam no Discord, no Meet ou em qualquer chamada.
+
 ### 🔌 Integrações
 GitHub, Notion, Spotify, Outlook/Microsoft 365, Cal.com, Vercel, Stripe, Resend e n8n. Conecte só o que quiser, e desconecte quando quiser.
+
+<br>
+
+## 📱 Ally Mobile
+
+O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica ainda melhor junto com o PC.
+
+<div align="center">
+<img src="assets/mobile-telas.png" alt="Telas do Ally Mobile: início, conversa, chamada com câmera, Meu PC e perfil" width="100%">
+</div>
+
+<br>
+
+<div align="center">
+<img src="assets/mobile.gif" alt="Apresentação do Ally Mobile" width="720">
+</div>
+
+<br>
+
+| | O que dá para fazer |
+|---|---|
+| 💬 **Conversa** | Fotos, áudio, imagens e vídeos criados por IA, tabelas e código. Copie, corrija e mande de novo qualquer mensagem. |
+| 📞 **Chamada** | Fale e ele responde na hora. Ligue a câmera e pergunte sobre o que está na sua frente. |
+| 🔔 **Para você** | Você conta os assuntos, o Ally lê os sites de notícias e avisa no celular só o que interessa. |
+| 📝 **Agenda e notas** | Iguais no celular e no PC. Grave um áudio e ele vira nota. |
+| 🌍 **Tradutor** | Mais de 100 línguas na lista, e você pode escrever qualquer outra. |
+| 🖥️ **Meu PC** | Abra programas, controle a música, acompanhe os agentes, suspenda ou desligue e peça coisas ao Ally do PC. |
+| 👤 **Perfil** | Seu plano, seus créditos e suas estatísticas. |
+
+### 🔗 Como o celular conversa com o PC
+
+1. No PC, abra **Configurações → Ally Connect** e clique em **Conectar meu celular**.
+2. No celular, abra **Meu PC** e leia o código.
+3. Confira se o número é igual nas duas telas e clique em **Permitir**.
+
+Em casa, os dois falam direto pelo Wi-Fi. Fora de casa, a ligação passa pela Supremacy, que só leva dados **cifrados de ponta a ponta** e não consegue ler o que passa. Ações maiores no PC pedem a sua digital no celular.
+
+> 🧪 O Ally Mobile está **em testes**, para Android de 64 bits. Quando o aplicativo for aberto para todo mundo, ele aparece na página de **[Releases](https://github.com/SupremacyGG/Ally/releases)**.
 
 <br>
 
@@ -187,6 +264,11 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 </details>
 
 <details>
+<summary><b>Preciso do PC ligado para usar o Ally no celular?</b></summary>
+<br>Não. Conversa, chamada, notícias, agenda, notas e tradutor funcionam só com o celular. O PC precisa estar ligado para a área Meu PC.
+</details>
+
+<details>
 <summary><b>O Ally pesa no jogo?</b></summary>
 <br>No Modo Jogo ele se recolhe e reduz o uso de recursos. A IA na nuvem praticamente não usa o seu PC; a IA local usa CPU e GPU.
 </details>
@@ -214,13 +296,14 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 | O Ally não ouve a palavra de ativação | Confira a permissão de microfone em *Configurações → Permissões* e o dispositivo em *Configurações → Voz*. |
 | Sem internet, o app fecha a beta | A licença funciona alguns dias offline. Reconecte para renovar. |
 
-Não resolveu? Abra uma **[issue](https://github.com/SupremacyGG/Ally/issues)** descrevendo o que aconteceu, ou fale com a gente no **[Discord](https://supremacyhub.site)**.
+Não resolveu? Abra uma **[issue](https://github.com/SupremacyGG/Ally/issues)** descrevendo o que aconteceu, ou fale com a gente no **[Discord](https://discord.gg/uEuBmPuXUQ)**.
 
 <br>
 
 ## 🔗 Links
 
 - 🌐 **Site:** [supremacyhub.site](https://supremacyhub.site)
+- 💬 **Discord:** [discord.gg/uEuBmPuXUQ](https://discord.gg/uEuBmPuXUQ)
 - 🤖 **Planos do Jarvis Ally:** [supremacyhub.site/jarvis](https://supremacyhub.site/jarvis)
 - ⬇️ **Downloads:** [Releases](https://github.com/SupremacyGG/Ally/releases)
 - 🐞 **Bugs e sugestões:** [Issues](https://github.com/SupremacyGG/Ally/issues)
