@@ -78,7 +78,7 @@ O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, el
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<sub>As novidades do PC fazem parte da versão 0.9.8.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.9.</sub>
 
 <br>
 
