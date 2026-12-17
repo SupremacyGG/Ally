@@ -1,22 +1,24 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" alt="Supremacy Ally" width="100%">
+<img src="assets/banner.svg?v=3" alt="Supremacy Ally" width="100%">
 
 <br>
 
 <a href="https://github.com/SupremacyGG/Ally/releases/latest/download/Supremacy.Ally.Setup.exe"><img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS-7a88ff?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar para Windows" height="44"></a>
+&nbsp;
+<a href="https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk"><img src="https://img.shields.io/badge/BAIXAR_PARA_ANDROID-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar para Android" height="44"></a>
 
 <br><br>
 
 <img src="https://img.shields.io/badge/status-beta_fechada-7a88ff?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Windows-10_|_11_(64_bits)-f7f8fa?style=flat-square&labelColor=16161b">
-<img src="https://img.shields.io/badge/Android-em_testes-5cc48c?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/Android-64_bits-5cc48c?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/idiomas-PT_|_EN_|_ES_|_RU-f7f8fa?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/IA-nuvem_ou_local-ebb24d?style=flat-square&labelColor=16161b">
 
 <br><br>
 
-**[Novidades](#-novidades)** · **[Recursos](#-o-que-o-ally-faz)** · **[No celular](#-ally-mobile)** · **[Instalar](#-instalação)** · **[Entrar na beta](#-como-entrar-na-beta)** · **[Primeiros passos](#-primeiros-passos)** · **[FAQ](#-perguntas-frequentes)** · **[Problemas](#-solução-de-problemas)** · **[Privacidade](PRIVACY.md)** · **[Termos](TERMS.md)**
+**[Novidades](#-novidades)** · **[As áreas](#-as-áreas-do-ally)** · **[No celular](#-ally-mobile)** · **[PC + celular](#-pc-e-celular-juntos)** · **[Instalar](#-instalação-no-windows)** · **[Entrar na beta](#-como-entrar-na-beta)** · **[Primeiros passos](#-primeiros-passos)** · **[Segurança](#-segurança)** · **[FAQ](#-perguntas-frequentes)** · **[Problemas](#-solução-de-problemas)** · **[Privacidade](PRIVACY.md)** · **[Termos](TERMS.md)**
 
 </div>
 
@@ -24,80 +26,107 @@
 
 ## 👀 Conheça o Ally
 
-O **Supremacy Ally** é um assistente de IA que mora no topo da sua tela, numa ilha discreta com dois olhinhos. Ele fica quietinho enquanto você trabalha ou joga e, quando você chama, **conversa, pesquisa, organiza o seu dia e executa tarefas no seu PC**.
-
-Sem abrir navegador, sem trocar de janela: **você fala, ele faz.**
+O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, ele mora numa ilha discreta no topo da tela. No Android, ele vai junto no seu bolso. Você chama e ele **conversa, pesquisa, organiza o seu dia e executa tarefas no seu PC**.
 
 <div align="center">
-<img src="assets/ally-olhos.gif" alt="Os olhos do Ally reagindo" width="440">
-<br><sub>Ele pisca, olha para o cursor e reage ao que você diz: carinho, orgulho, surpresa…</sub>
+<a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4"><img src="assets/video-capa.png" alt="Assistir à apresentação do Supremacy Ally" width="820"></a>
+<br><sub>▶️ Clique para assistir à apresentação (1 min 27 s, sem som)</sub>
 </div>
+
+<br>
+
+| | 🖥️ No PC | 📱 No celular |
+|---|---|---|
+| **O que é** | Uma ilha no topo do Windows, com voz, agentes e controle do computador | O Ally inteiro no Android, sozinho ou junto com o PC |
+| **Baixar** | [Instalador para Windows](https://github.com/SupremacyGG/Ally/releases/latest) | [APK para Android](https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk) |
+| **Precisa de** | Windows 10 ou 11, 64 bits | Android 7 ou mais novo, 64 bits |
 
 <br>
 
 ## 🆕 Novidades
 
-O que chega na versão 0.9.7 e no aplicativo de celular.
-
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
 <img src="assets/pet-janelas.gif" alt="O Pet Ally andando na barra de tarefas e pulando em cima das janelas" width="100%">
-<br><b>Um pet que mora na sua tela</b><br><sub>Ele anda na barra de tarefas, sobe nas janelas abertas e acompanha quando você arrasta uma.</sub>
+<br><b>Um pet que mora na sua tela</b><br><sub>Anda na barra de tarefas, sobe nas janelas e acompanha quando você arrasta uma.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/ally-connect.png" alt="Área do Ally Connect nas configurações" width="100%">
-<br><b>Ally Connect</b><br><sub>O celular conversa com o PC depois de ler um código. Para usar fora de casa, é só ligar um botão.</sub>
+<img src="assets/area-connect.gif" alt="PC e celular mostrando o mesmo número e trocando dados cifrados" width="100%">
+<br><b>Ally Connect</b><br><sub>Leia um código e o celular passa a conversar com o PC.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/area-clipboard.gif" alt="Textos copiados entrando numa lista, um deles fixado" width="100%">
+<br><b>Clipboard IA</b><br><sub>Guarda o que você copia. Fixe o que importa; o resto some em 5 dias. Senhas e chaves ficam de fora.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/area-luzes.gif" alt="Ventoinhas trocando de cor" width="100%">
+<br><b>Luzes do PC</b><br><sub>Peça uma cor para as ventoinhas e os LEDs (com o OpenRGB).</sub>
 </td>
 </tr>
 </table>
 
-- 📱 **Ally Mobile:** o Ally inteiro no Android, sozinho ou junto com o seu PC. [Veja abaixo](#-ally-mobile).
-- 📋 **Clipboard IA:** guarda os textos e prints que você copia. Fixe o que importa; o resto some sozinho em 5 dias. Senhas e chaves ficam de fora.
-- 👀 **Olhos com vida própria:** cada par pisca, olha e se mexe no seu ritmo, sem repetir o do lado.
+- 📱 **Ally Mobile:** o aplicativo para Android chegou. [Veja abaixo](#-ally-mobile).
+- 👀 **Olhos com vida própria:** cada par pisca, olha e se mexe no seu ritmo.
 - 🌐 **Tradutor e Notekeeper renovados:** entendem melhor a fala, com reconhecimento offline quando o Parakeet está instalado.
-- 💡 **Luzes do PC:** peça uma cor para as ventoinhas e os LEDs (com o OpenRGB).
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<br>
-
-## 🫧 O mascote do Ally
-
-Na primeira vez que você abre o app, um Ally em 3D aparece flutuando pela tela e apresenta cada área: ele acena, viaja até o item, aponta com as mãozinhas, gesticula enquanto fala e comemora no fim. Ele pode falar com voz, se você quiser.
-
-Dá para escolher o formato dele em **Configurações**: **risole** (o padrão, igual à logo) ou **bolinha**.
-
-<div align="center">
-<img src="assets/ally-mascote-dark.gif" alt="O mascote do Ally nos formatos risole e bolinha, no tema escuro" width="600">
-<br><sub>Risole e bolinha, no tema escuro</sub>
-<br><br>
-<img src="assets/ally-mascote-light.gif" alt="O mascote do Ally nos formatos risole e bolinha, no tema claro" width="600">
-<br><sub>E no tema claro</sub>
-</div>
+<sub>As novidades do PC fazem parte da versão 0.9.7.</sub>
 
 <br>
 
-## 🎬 Veja em ação
+## 🎬 As áreas do Ally
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/ally-voz.gif" alt="Ally ouvindo, pensando e respondendo" width="100%">
-<br><b>Você fala, ele entende</b><br><sub>Ouvindo → pensando → respondendo, tudo na ilha.</sub>
+<img src="assets/area-voz.gif" alt="Animação da área Voz" width="100%">
+<br><b>Voz</b><br><sub>Peça do seu jeito. Ele ouve, entende e faz.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/ally-painel.gif" alt="Painel do Ally abrindo" width="100%">
-<br><b>Um toque e o painel abre</b><br><sub>Chat, chamada e ferramentas sem sair do que você está fazendo.</sub>
+<img src="assets/area-tradutor.gif" alt="Animação da área Tradutor ao vivo" width="100%">
+<br><b>Tradutor ao vivo</b><br><sub>Legenda na ilha o que os outros falam no Discord, no Meet ou em qualquer chamada.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/area-notekeeper.gif" alt="Animação da área Notekeeper" width="100%">
+<br><b>Notekeeper</b><br><sub>Ouve a reunião e entrega resumo, decisões e tarefas.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/area-tutor.gif" alt="Animação da área Tutor" width="100%">
+<br><b>Tutor</b><br><sub>Cursos de idiomas e matérias, com lições, nota e revisão.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/area-agentes.gif" alt="Animação da área Agentes" width="100%">
+<br><b>Agentes</b><br><sub>Trabalham em segundo plano e pedem o seu sim nas ações sensíveis.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/area-cerebro.gif" alt="Animação da área Cérebro" width="100%">
+<br><b>Cérebro</b><br><sub>Liga notas, projetos e conversas num mapa de conhecimento.</sub>
 </td>
 </tr>
 </table>
 
-<div align="center">
+<div align="center"><sub>Animações ilustrativas de cada área.</sub></div>
+
 <br>
-<img src="assets/pc-areas.gif" alt="Tradutor, Notekeeper, Tutor, Agentes, Cérebro e Pet no painel do Ally" width="820">
-<br><sub>Tradutor, Notekeeper, Tutor, Agentes, Cérebro e Pet, tudo no mesmo painel</sub>
-</div>
+
+### 🫧 O mascote
+
+Na primeira vez, um Ally em 3D aparece na tela e apresenta cada área: acena, aponta, gesticula e comemora no fim. Você escolhe entre **risole** (igual à logo) e **bolinha**.
+
+<table>
+<tr>
+<td width="58%" align="center" valign="middle"><img src="assets/ally-mascote-dark.gif" alt="O mascote do Ally nos formatos risole e bolinha" width="100%"></td>
+<td width="42%" align="center" valign="middle"><img src="assets/ally-olhos.gif" alt="Os olhos do Ally reagindo" width="100%"><br><sub>Os olhos piscam, acompanham o cursor e reagem ao que você diz.</sub></td>
+</tr>
+</table>
 
 <br>
 
@@ -155,13 +184,7 @@ GitHub, Notion, Spotify, Outlook/Microsoft 365, Cal.com, Vercel, Stripe, Resend 
 O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica ainda melhor junto com o PC.
 
 <div align="center">
-<img src="assets/mobile-telas.png" alt="Telas do Ally Mobile: início, conversa, chamada com câmera, Meu PC e perfil" width="100%">
-</div>
-
-<br>
-
-<div align="center">
-<img src="assets/mobile.gif" alt="Apresentação do Ally Mobile" width="720">
+<img src="assets/mobile.gif" alt="Telas do Ally Mobile: início, conversa, câmera, notícias, notas, programas do PC e pedido de aprovação" width="820">
 </div>
 
 <br>
@@ -176,28 +199,63 @@ O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica aind
 | 🖥️ **Meu PC** | Abra programas, controle a música, acompanhe os agentes, suspenda ou desligue e peça coisas ao Ally do PC. |
 | 👤 **Perfil** | Seu plano, seus créditos e suas estatísticas. |
 
-### 🔗 Como o celular conversa com o PC
-
-1. No PC, abra **Configurações → Ally Connect** e clique em **Conectar meu celular**.
-2. No celular, abra **Meu PC** e leia o código.
-3. Confira se o número é igual nas duas telas e clique em **Permitir**.
-
-Em casa, os dois falam direto pelo Wi-Fi. Fora de casa, a ligação passa pela Supremacy, que só leva dados **cifrados de ponta a ponta** e não consegue ler o que passa. Ações maiores no PC pedem a sua digital no celular.
-
-> 🧪 O Ally Mobile está **em testes**, para Android de 64 bits. Quando o aplicativo for aberto para todo mundo, ele aparece na página de **[Releases](https://github.com/SupremacyGG/Ally/releases)**.
+<div align="center">
+<img src="assets/mobile-telas.png" alt="Início, conversa, chamada com câmera, Meu PC e perfil" width="100%">
+</div>
 
 <br>
 
-## 🔐 Você no controle
+### Instalar no Android
+
+1. No celular, **[baixe o APK](https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk)** e abra o arquivo.
+2. O Android pede para liberar a instalação por esse navegador. Permita e toque em **Instalar**.
+3. Entre com a sua conta Supremacy ou use a sua própria chave de IA.
+
+> Já tinha uma versão de teste do Ally Mobile? Desinstale antes, só desta vez. O que estiver só no celular é apagado junto.
+
+<br>
+
+## 🔗 PC e celular juntos
+
+<div align="center">
+<img src="assets/area-connect.gif" alt="PC e celular mostrando o mesmo número e trocando dados cifrados" width="640">
+</div>
+
+1. No PC, abra **Configurações → Ally Connect** e clique em **Conectar meu celular**.
+2. No celular, abra **Meu PC** e leia o código, com os dois no mesmo Wi-Fi.
+3. Confira se o número é igual nas duas telas e clique em **Permitir**.
+
+Depois disso, dá para abrir programas, controlar a música, acompanhar os agentes, suspender o PC e pedir coisas ao Ally do computador. Agenda e notas ficam iguais nos dois.
+
+<br>
+
+## 🔐 Segurança
+
+### Você no controle
 
 - **Permissões por recurso:** microfone, captura de tela, controle de janelas, teclado e mouse, leitura e escrita de arquivos, navegador, área de transferência, notificações e inicialização. Cada uma pode valer **uma vez, durante a sessão, sempre ou nunca**.
 - **Pastas liberadas:** o Ally só lê ou escreve nas pastas que você autorizar, com acesso de leitura ou leitura e escrita.
 - **Confirmação nas ações de risco:** apagar, executar comandos ou mexer no sistema sempre pedem a sua aprovação.
 - **Seus dados no seu PC:** chaves criptografadas e histórico local, com botão para apagar tudo. Detalhes na [Política de Privacidade](PRIVACY.md).
 
+### Ligação entre PC e celular
+
+- **Cifrada de ponta a ponta:** em casa, direto pelo Wi-Fi. Fora de casa, a ligação passa pela Supremacy, que só leva dados cifrados e não consegue ler o conteúdo.
+- **Só entra quem você deixa:** o código vale uma vez e o número precisa ser igual nas duas telas. Tirar um celular da lista corta o acesso na hora.
+- **Lista fechada de comandos:** o celular só pede o que o Ally conhece, e as ações maiores pedem a sua confirmação.
+
+### O aplicativo
+
+- As chaves de IA ficam no cofre do Android e no cofre do Windows, nunca dentro do aplicativo.
+- O APK oficial é sempre o deste repositório. Para conferir, o certificado dele tem este SHA-256:
+
+```
+43de1ddba8a73025b650b20380a019dc9f8807b2a6cdd7d3409bbfaba1aa2580
+```
+
 <br>
 
-## 🚀 Instalação
+## 🚀 Instalação no Windows
 
 1. **[Baixe o instalador](https://github.com/SupremacyGG/Ally/releases/latest)**: em *Assets*, clique em `Supremacy Ally Setup.exe`.
 2. Abra o arquivo. Se aparecer **"O Windows protegeu o computador"** (SmartScreen), clique em **Mais informações → Executar assim mesmo**.
@@ -280,7 +338,7 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 
 <details>
 <summary><b>O app atualiza sozinho?</b></summary>
-<br>Novas versões são publicadas em <a href="https://github.com/SupremacyGG/Ally/releases">Releases</a>. Baixe e instale por cima: suas configurações são mantidas.
+<br>Novas versões são publicadas em <a href="https://github.com/SupremacyGG/Ally/releases">Releases</a>. Baixe e instale por cima: suas configurações são mantidas. No celular é igual, com o APK novo.
 </details>
 
 <br>
@@ -305,7 +363,7 @@ Não resolveu? Abra uma **[issue](https://github.com/SupremacyGG/Ally/issues)** 
 - 🌐 **Site:** [supremacyhub.site](https://supremacyhub.site)
 - 💬 **Discord:** [discord.gg/uEuBmPuXUQ](https://discord.gg/uEuBmPuXUQ)
 - 🤖 **Planos do Jarvis Ally:** [supremacyhub.site/jarvis](https://supremacyhub.site/jarvis)
-- ⬇️ **Downloads:** [Releases](https://github.com/SupremacyGG/Ally/releases)
+- ⬇️ **Downloads:** [Windows](https://github.com/SupremacyGG/Ally/releases) · [Android](https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk)
 - 🐞 **Bugs e sugestões:** [Issues](https://github.com/SupremacyGG/Ally/issues)
 - 🛡️ **[Política de Privacidade](PRIVACY.md)** · 📜 **[Termos de Uso](TERMS.md)**
 
@@ -317,6 +375,6 @@ Não resolveu? Abra uma **[issue](https://github.com/SupremacyGG/Ally/issues)** 
 
 **Supremacy Ally** · feito com 💜 no Brasil pela [Supremacy](https://supremacyhub.site)
 
-<sub>Este repositório distribui o instalador oficial do Supremacy Ally. O código-fonte não é público. © 2026 Supremacy. Todos os direitos reservados.</sub>
+<sub>Este repositório distribui o instalador do Supremacy Ally para Windows e o aplicativo para Android. O código-fonte não é público. © 2026 Supremacy. Todos os direitos reservados.</sub>
 
 </div>
