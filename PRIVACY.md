@@ -51,6 +51,10 @@ O endereço IP das requisições é usado apenas para **limitar abusos** (prote�
 
 **Vêm desligadas.** Se você ligar em Configurações → Privacidade, enviamos apenas números de uso agregados (por exemplo: quantas vezes um recurso foi aberto). **Nunca** conversas, arquivos, senhas, áudio ou capturas de tela.
 
+### Relatórios de erro
+
+A partir da versão 0.9.7 do PC, os relatórios de erro também **vêm desligados**. Se você ligar, vão só o erro, o ponto do código, a versão do Ally e a do sistema. Antes de enviar, o app tira chaves, e-mails, endereços de rede e o seu nome das pastas. Em **Relatar problema**, vai o texto que você escrever e o contato, se você quiser dar um. O endereço IP não é gravado, e os relatórios somem 180 dias depois da última vez que o erro aconteceu.
+
 ## 5. Ally Mobile e Ally Connect
 
 No aplicativo para Android:
