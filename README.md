@@ -1,4 +1,4 @@
-# Ally Mobile 0.4.0 (293)
+# Ally Mobile 0.5.0 (305)
 
 Aplicativo do Supremacy Ally para Android 7 ou mais novo, 64 bits.
 
@@ -7,5 +7,5 @@ Aplicativo do Supremacy Ally para Android 7 ou mais novo, 64 bits.
 SHA-256 do arquivo:
 
 ```
-0455f8f7a30b6a2489dbedb814ef8105d405bfb567f79b83cacbd372393cffc5
+6814447356a68902d055f2ccc79411bd6cd6f9aeac57af2dc15ad02015e0a6f3
 ```
