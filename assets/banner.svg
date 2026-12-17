@@ -59,9 +59,9 @@
   </g>
 
   <!-- textos -->
-  <text x="640" y="262" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="7" fill="#9aa6ff">ASSISTENTE DE IA PARA WINDOWS</text>
+  <text x="640" y="262" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="7" fill="#9aa6ff">ASSISTENTE DE IA PARA WINDOWS E ANDROID</text>
   <text x="640" y="370" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="800" font-size="118" letter-spacing="-3" fill="url(#title)">Supremacy Ally</text>
-  <text x="640" y="430" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="#a9adc4">Ele vive no topo da sua tela. Você fala, ele faz.</text>
+  <text x="640" y="430" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="#a9adc4">No topo da sua tela e no seu bolso. Você fala, ele faz.</text>
 
   <!-- chips com ícones vetoriais -->
   <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="600" fill="#f2f3fa">

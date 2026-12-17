@@ -51,11 +51,22 @@ O endereço IP das requisições é usado apenas para **limitar abusos** (prote�
 
 **Vêm desligadas.** Se você ligar em Configurações → Privacidade, enviamos apenas números de uso agregados (por exemplo: quantas vezes um recurso foi aberto). **Nunca** conversas, arquivos, senhas, áudio ou capturas de tela.
 
-## 5. Serviços de terceiros
+## 5. Ally Mobile e Ally Connect
+
+No aplicativo para Android:
+
+- **Conversas, notas e preferências** ficam no celular, e o backup automático do Android fica desligado para elas. Desinstalar o app apaga tudo;
+- **Chaves de API** ficam no cofre do próprio Android;
+- **Microfone e câmera** só funcionam quando você usa. Na chamada com a câmera ligada, as imagens vão para o provedor de IA escolhido, para ele poder responder;
+- **Para você** lê sites de notícias públicos, e os assuntos que você escolheu vão para o provedor de IA separar o que interessa.
+
+Quando você conecta o celular ao PC, os dados trocados (pedidos, agenda, notas e, se você pedir, a configuração da IA) vão **cifrados de ponta a ponta**. Na mesma rede, eles vão direto de um para o outro. Fora de casa, passam pelo servidor da Supremacy, que não consegue ler o conteúdo. Você pode desligar o uso fora de casa ou remover o celular em **Configurações → Ally Connect**.
+
+## 6. Serviços de terceiros
 
 Ao usar um provedor externo de IA, voz ou integração, os dados enviados a ele também seguem os termos e a política de privacidade desse provedor. Escolha provedores em que você confia, ou use as opções locais.
 
-## 6. Seus direitos
+## 7. Seus direitos
 
 Você pode, a qualquer momento:
 
@@ -66,7 +77,7 @@ Você pode, a qualquer momento:
 
 Tratamos os dados de acordo com a **Lei Geral de Proteção de Dados (LGPD — Lei 13.709/2018)**.
 
-## 7. Mudanças nesta política
+## 8. Mudanças nesta política
 
 Podemos atualizar esta política em novas versões. A data no topo mostra a última atualização, e mudanças importantes serão avisadas no app ou no repositório.
 
