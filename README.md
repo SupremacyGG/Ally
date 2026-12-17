@@ -68,13 +68,17 @@ O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, el
 </tr>
 </table>
 
-- 📱 **Ally Mobile:** o aplicativo para Android chegou. [Veja abaixo](#-ally-mobile).
+- 🔄 **Atualização automática:** o Ally do PC se atualiza sozinho, e o do celular avisa e instala com um toque.
+- 📱 **Ally Mobile 0.5:** Economia, Cozinha, Treino, Rotinas, Cérebro e o que você copia no PC, também no celular. [Veja abaixo](#-ally-mobile).
+- 🗣️ **"Ei, Ally" no celular:** chame pelo nome com o app aberto, e diga "sai" para encerrar.
+- ⚡ **Ordens no PC mais rápidas:** "abre o Spotify" e "toca Queen" vão direto para a ação.
+- 🌍 **Internet no celular:** ele pesquisa e lê páginas sem precisar do PC.
 - 👀 **Olhos com vida própria:** cada par pisca, olha e se mexe no seu ritmo.
 - 🌐 **Tradutor e Notekeeper renovados:** entendem melhor a fala, com reconhecimento offline quando o Parakeet está instalado.
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<sub>As novidades do PC fazem parte da versão 0.9.6.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.7.</sub>
 
 <br>
 
