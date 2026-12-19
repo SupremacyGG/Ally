@@ -65,6 +65,12 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 </tr>
 </table>
 
+- ⏰ **Rotinas no celular, na hora exata:** com o PC conectado, quem faz é ele. Sem o PC, o celular faz sozinho, mesmo com o app fechado.
+- 💰 **Economia, Cozinha e Treino completos no celular,** sem precisar do PC. O que é de dinheiro e de saúde fica cifrado no aparelho.
+- 🎙️ **Escreva, dite ou converse dentro de cada área do celular,** e desfaça com um toque.
+- 👤 **A sua conta no PC:** plano, créditos e limites no pé da barra lateral.
+- 🏋️ **Treino do seu professor:** mande a foto ou o texto, e o Ally copia sem mudar nada e guia as séries.
+- 🎥 **A tela do PC em vídeo no celular,** a 60, 30 ou 15 quadros.
 - 🔄 **Atualização automática:** o Ally do PC se atualiza sozinho, e o do celular avisa e instala com um toque.
 - 🖥️ **A tela do PC no celular:** peça um print na conversa, ou veja ao vivo e controle com o dedo. Vem desligado, e você liga no PC em **Configurações → Ally Connect**.
 - 🤖 **Tudo do Ally do PC pelo celular:** janelas, tela cheia, clicar e digitar nos programas, nanobots e arquivos. Quem trabalha é o PC.
@@ -79,7 +85,7 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<sub>As novidades do PC fazem parte da versão 0.9.10, e as do celular, da 0.6.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.12, e as do celular, da 0.7.</sub>
 
 <br>
 
@@ -169,10 +175,13 @@ Você escolhe a cor do entalhe (Puro, Grafite, Ardósia, Obsidiana, Roxo), o est
 Controle do **Spotify** e da mídia do sistema por voz ou pela ilha, com volume e faixa atual sempre à mão.
 
 ### 🎮 Modo Jogo
-Copiloto e HUD in-game, clipador, monitor do PC (CPU, GPU, memória) e tradução de tela. O Ally se recolhe enquanto você joga e aparece quando você chama.
+Reconhece o jogo aberto, conta o seu tempo, salva clipes e prints quando você pede e mostra CPU, GPU e memória. O Ally se recolhe enquanto você joga e aparece quando você chama.
 
 ### 🧰 Ferramentas do PC
-Launcher de apps, clipboard com IA, snippets, teleprompter, timer de horas faturáveis, radar de mercado, caixa de ferramentas para devs e controle de janelas, tudo **dentro das permissões que você liberar**.
+Abrir programas, clipboard com IA, luzes do PC e controle de janelas, tudo **dentro das permissões que você liberar**.
+
+### 🔜 Em breve
+Radar de mercado, Screen Vision (o Ally entende o que está na tela) e Roteiro Live, um teleprompter para quem transmite.
 
 ### 🎓 Para aprender e registrar
 - **Tutor:** cursos de idiomas e matérias com lições, nota e revisão;
@@ -328,7 +337,7 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 
 <details>
 <summary><b>Preciso do PC ligado para usar o Ally no celular?</b></summary>
-<br>Não. Conversa, chamada, notícias, agenda, notas e tradutor funcionam só com o celular. O PC precisa estar ligado para a área Meu PC.
+<br>Não. Conversa, chamada, notícias, agenda, notas, tradutor, economia, cozinha, treino e rotinas funcionam só com o celular. O PC precisa estar ligado para a área Meu PC e para rotinas que mexem no computador.
 </details>
 
 <details>
