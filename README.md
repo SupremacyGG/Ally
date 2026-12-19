@@ -6,7 +6,7 @@
 
 <a href="https://github.com/SupremacyGG/Ally/releases/latest/download/Supremacy.Ally.Setup.exe"><img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS-7a88ff?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar para Windows" height="44"></a>
 &nbsp;
-<a href="https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk"><img src="https://img.shields.io/badge/BAIXAR_PARA_ANDROID-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar para Android" height="44"></a>
+<a href="https://github.com/SupremacyGG/Ally/releases/latest/download/Ally.Mobile.apk"><img src="https://img.shields.io/badge/BAIXAR_PARA_ANDROID-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar para Android" height="44"></a>
 
 <br><br>
 
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 | | 🖥️ No PC | 📱 No celular |
 |---|---|---|
 | **O que é** | Uma ilha no topo do Windows, com voz, agentes e controle do computador | O Ally inteiro no Android, sozinho ou junto com o PC |
-| **Baixar** | [Instalador para Windows](https://github.com/SupremacyGG/Ally/releases/latest) | [APK para Android](https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk) |
+| **Baixar** | [Instalador para Windows](https://github.com/SupremacyGG/Ally/releases/latest) | [APK para Android](https://github.com/SupremacyGG/Ally/releases/latest/download/Ally.Mobile.apk) |
 | **Precisa de** | Windows 10 ou 11, 64 bits | Android 7 ou mais novo, 64 bits |
 
 <br>
@@ -66,7 +66,11 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 </table>
 
 - 🔄 **Atualização automática:** o Ally do PC se atualiza sozinho, e o do celular avisa e instala com um toque.
-- 📱 **Ally Mobile 0.5:** Economia, Cozinha, Treino, Rotinas, Cérebro e o que você copia no PC, também no celular. [Veja abaixo](#-ally-mobile).
+- 🖥️ **A tela do PC no celular:** peça um print na conversa, ou veja ao vivo e controle com o dedo. Vem desligado, e você liga no PC em **Configurações → Ally Connect**.
+- 🤖 **Tudo do Ally do PC pelo celular:** janelas, tela cheia, clicar e digitar nos programas, nanobots e arquivos. Quem trabalha é o PC.
+- 🔔 **Notícias do seu jeito:** quantas por dia de cada assunto e em quais horários.
+- 🧩 **Atalhos no Android:** widget, botão no painel rápido, compartilhar com o Ally e toque longo no ícone.
+- 📱 **Áreas no celular:** Economia, Cozinha, Treino, Rotinas, Cérebro e o que você copia no PC, também no celular. [Veja abaixo](#-ally-mobile).
 - 🗣️ **"Ei, Ally" no celular:** chame pelo nome com o app aberto, e diga "sai" para encerrar.
 - ⚡ **Ordens no PC mais rápidas:** "abre o Spotify" e "toca Queen" vão direto para a ação.
 - 🌍 **Internet no celular:** ele pesquisa e lê páginas sem precisar do PC.
@@ -75,7 +79,7 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<sub>As novidades do PC fazem parte da versão 0.9.9.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.10, e as do celular, da 0.6.</sub>
 
 <br>
 
@@ -208,7 +212,7 @@ O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica aind
 
 ### Instalar no Android
 
-1. No celular, **[baixe o APK](https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk)** e abra o arquivo.
+1. No celular, **[baixe o APK](https://github.com/SupremacyGG/Ally/releases/latest/download/Ally.Mobile.apk)** e abra o arquivo.
 2. O Android pede para liberar a instalação por esse navegador. Permita e toque em **Instalar**.
 3. Entre com a sua conta Supremacy ou use a sua própria chave de IA.
 
@@ -258,7 +262,7 @@ Depois disso, dá para abrir programas, controlar a música, acompanhar os agent
 
 ## 🚀 Instalação no Windows
 
-1. **[Baixe o instalador](https://github.com/SupremacyGG/Ally/releases/latest)**: em *Assets*, clique em `Supremacy Ally Setup.exe`.
+1. **[Baixe o instalador](https://github.com/SupremacyGG/Ally/releases/latest)**: em *Assets*, clique em `Supremacy.Ally.Setup.exe`.
 2. Abra o arquivo. Se aparecer **"O Windows protegeu o computador"** (SmartScreen), clique em **Mais informações → Executar assim mesmo**.
    <br><sub>Isso acontece porque o app ainda não tem certificado de assinatura digital, comum em beta. O instalador oficial é sempre o deste repositório.</sub>
 3. Siga o instalador. O Ally abre sozinho no fim e aparece no topo da tela.
@@ -364,7 +368,7 @@ Não resolveu? Abra uma **[issue](https://github.com/SupremacyGG/Ally/issues)** 
 - 🌐 **Site:** [supremacyhub.site](https://supremacyhub.site)
 - 💬 **Discord:** [discord.gg/uEuBmPuXUQ](https://discord.gg/uEuBmPuXUQ)
 - 🤖 **Planos do Jarvis Ally:** [supremacyhub.site/jarvis](https://supremacyhub.site/jarvis)
-- ⬇️ **Downloads:** [Windows](https://github.com/SupremacyGG/Ally/releases) · [Android](https://github.com/SupremacyGG/Ally/raw/ally-mobile/Ally-Mobile.apk)
+- ⬇️ **Downloads:** [Windows](https://github.com/SupremacyGG/Ally/releases) · [Android](https://github.com/SupremacyGG/Ally/releases/latest/download/Ally.Mobile.apk)
 - 🐞 **Bugs e sugestões:** [Issues](https://github.com/SupremacyGG/Ally/issues)
 - 🛡️ **[Política de Privacidade](PRIVACY.md)** · 📜 **[Termos de Uso](TERMS.md)**
 
