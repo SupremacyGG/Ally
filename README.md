@@ -7,5 +7,5 @@ Aplicativo do Supremacy Ally para Android 7 ou mais novo, 64 bits.
 SHA-256 do arquivo:
 
 ```
-6814447356a68902d055f2ccc79411bd6cd6f9aeac57af2dc15ad02015e0a6f3
+876217829aeddc9a81fca313dfe1974311788933d8c539a9600a0eef391f3f27
 ```
