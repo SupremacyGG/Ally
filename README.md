@@ -1,4 +1,4 @@
-# Ally Mobile 0.5.0 (305)
+# Ally Mobile 0.6.0 (314)
 
 Aplicativo do Supremacy Ally para Android 7 ou mais novo, 64 bits.
 
