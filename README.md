@@ -29,8 +29,8 @@
 O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, ele mora numa ilha discreta no topo da tela. No Android, ele vai junto no seu bolso. Você chama e ele **conversa, pesquisa, organiza o seu dia e executa tarefas no seu PC**.
 
 <div align="center">
-<a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4"><img src="assets/ally-apresentacao.webp" alt="Apresentação do Ally: ele explica o que faz, com a tela do PC e a do celular lado a lado" width="100%"></a>
-<br><b><a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4">▶ Assistir com som (3 min 29 s)</a></b>
+<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42293c43b95b3c0779880bc95667d21c3bfc957e/assets/ally-apresentacao.mp4"><img src="assets/ally-apresentacao.webp" alt="Apresentação do Ally: ele explica o que faz, com a tela do PC e a do celular lado a lado" width="100%"></a>
+<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42293c43b95b3c0779880bc95667d21c3bfc957e/assets/ally-apresentacao.mp4">▶ Assistir com som (3 min 29 s)</a></b>
 </div>
 
 <br>
