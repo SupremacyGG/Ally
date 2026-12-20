@@ -28,7 +28,10 @@
 
 O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, ele mora numa ilha discreta no topo da tela. No Android, ele vai junto no seu bolso. Você chama e ele **conversa, pesquisa, organiza o seu dia e executa tarefas no seu PC**.
 
-https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
+<div align="center">
+<a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4"><img src="assets/ally-apresentacao.webp" alt="Apresentação do Ally: a plateia de Allys em 3D e o Ally se apresentando" width="100%"></a>
+<br><b><a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4">▶ Assistir com som (1 min 25 s)</a></b>
+</div>
 
 <br>
 
@@ -42,15 +45,70 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 
 ## 🆕 Novidades
 
+### Um Ally muito mais vivo
+
+<div align="center">
+<img src="assets/ally-movimentos.webp" alt="Uma plateia de Allys em 3D, cada um com um movimento e uma roupa" width="100%">
+</div>
+
+O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressões e 40 transições. Ele escolhe sozinho o que combina com o momento e passa de um movimento para o outro sem trancos.
+
+### No celular
+
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/pet-janelas.gif" alt="O Pet Ally andando na barra de tarefas e pulando em cima das janelas" width="100%">
-<br><b>Um pet que mora na sua tela</b><br><sub>Anda na barra de tarefas, sobe nas janelas e acompanha quando você arrasta uma.</sub>
+<img src="assets/novo-chamada.webp" alt="Chamada com o Ally reagindo a música, comida e comemoração" width="100%">
+<br><b>Chamada que sente o assunto</b><br><sub>Roupa, rosto, gestos e luz mudam conforme a conversa.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-connect.gif" alt="PC e celular mostrando o mesmo número e trocando dados cifrados" width="100%">
-<br><b>Ally Connect</b><br><sub>Leia um código e o celular passa a conversar com o PC.</sub>
+<img src="assets/novo-meupc.webp" alt="Meu PC com música, atalhos e luzes" width="100%">
+<br><b>Meu PC completo</b><br><sub>Música com capa, som, luzes, programas, agentes e bloqueio.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-controle.webp" alt="Tela do PC no celular, em pé e em tela cheia" width="100%">
+<br><b>Controle do PC com o dedo</b><br><sub>Toque, ponteiro, zoom, teclado e tela cheia.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-agentes.webp" alt="Conversa ao vivo com um agente de código e o arquivo mudado" width="100%">
+<br><b>Agentes de código ao vivo</b><br><sub>Acompanhe a conversa, veja o que mudou e mande a próxima ordem.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-nanobots.webp" alt="Nanobots dividindo um trabalho" width="100%">
+<br><b>Nanobots</b><br><sub>Vários ajudantes dividem um trabalho grande, no celular ou no PC.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-agenda.webp" alt="Agenda com o mês inteiro" width="100%">
+<br><b>Agenda do mês</b><br><sub>Compromissos, contas e rotinas no mesmo calendário.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-paravoce.webp" alt="Notícias com imagem, e uma sendo apagada com o dedo" width="100%">
+<br><b>Para você</b><br><sub>Notícias com imagem, para ouvir, filtrar ou apagar com o dedo.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-clipboard.webp" alt="Texto copiado no celular aparecendo no PC" width="100%">
+<br><b>Copia no celular, cola no PC</b><br><sub>O clipboard agora vai nos dois sentidos.</sub>
+</td>
+</tr>
+</table>
+
+### No PC
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/novo-estatisticas.webp" alt="Estatísticas do PC, do celular e dos dois juntos" width="100%">
+<br><b>Estatísticas do celular no PC</b><br><sub>Veja cada um ou os dois somados. O tempo dos apps só aparece se você ligar.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/pet-janelas.gif" alt="O Pet Ally andando na barra de tarefas e pulando em cima das janelas" width="100%">
+<br><b>Um pet que mora na sua tela</b><br><sub>Anda na barra de tarefas, sobe nas janelas e acompanha quando você arrasta uma.</sub>
 </td>
 </tr>
 <tr>
@@ -65,8 +123,12 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 </tr>
 </table>
 
+<details>
+<summary><b>Tudo o que chegou nas últimas versões</b></summary>
+<br>
+
 - 🎓 **Tutor novo, no PC e no celular:** lições curtas com exercícios sobre qualquer assunto, revisão do que errou e dias seguidos.
-- 👕 **Roupas do Ally:** ele se veste conforme a aula, e você escolhe o visual.
+- 👕 **Roupas do Ally:** ele se veste conforme a aula ou o assunto, e você escolhe o visual.
 - 💬 **Conversas iguais no PC, no celular e no site,** pela conta Supremacy.
 - 🏝️ **Ally na tela do celular:** uma ilha por cima dos outros apps, com música, letra, avisos e timers.
 - 🏠 **A casa pelo celular:** ar-condicionado pelo Wi-Fi e outros aparelhos pelo Home Assistant, sem o PC.
@@ -91,6 +153,8 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 - 🌐 **Tradutor e Notekeeper renovados:** entendem melhor a fala, com reconhecimento offline quando o Parakeet está instalado.
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
+
+</details>
 
 <sub>As novidades do PC fazem parte da versão 0.9.15, e as do celular, da 0.9.1.</sub>
 
@@ -141,8 +205,8 @@ Na primeira vez, um Ally em 3D aparece na tela e apresenta cada área: acena, ap
 
 <table>
 <tr>
-<td width="58%" align="center" valign="middle"><img src="assets/ally-mascote-dark.gif" alt="O mascote do Ally nos formatos risole e bolinha" width="100%"></td>
-<td width="42%" align="center" valign="middle"><img src="assets/ally-olhos.gif" alt="Os olhos do Ally reagindo" width="100%"><br><sub>Os olhos piscam, acompanham o cursor e reagem ao que você diz.</sub></td>
+<td width="50%" align="center" valign="top"><img src="assets/ally-expressoes.webp" alt="As expressões do Ally" width="100%"><br><b>68 expressões</b><br><sub>Do riso com lágrimas ao olhar pidão.</sub></td>
+<td width="50%" align="center" valign="top"><img src="assets/ally-roupas.webp" alt="As roupas do Ally" width="100%"><br><b>22 roupas</b><br><sub>Algumas combinam com a aula, outras são só pela graça.</sub></td>
 </tr>
 </table>
 
@@ -205,7 +269,7 @@ GitHub, Notion, Spotify, Outlook/Microsoft 365, Cal.com, Vercel, Stripe, Resend 
 O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica ainda melhor junto com o PC.
 
 <div align="center">
-<img src="assets/mobile.gif" alt="Telas do Ally Mobile: início, conversa, câmera, notícias, notas, programas do PC e pedido de aprovação" width="820">
+<img src="assets/mobile-telas.webp" alt="Chamada, Meu PC, agente de código, nanobots, agenda e controle do PC" width="100%">
 </div>
 
 <br>
@@ -213,16 +277,13 @@ O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica aind
 | | O que dá para fazer |
 |---|---|
 | 💬 **Conversa** | Fotos, áudio, imagens e vídeos criados por IA, tabelas e código. Copie, corrija e mande de novo qualquer mensagem. |
-| 📞 **Chamada** | Fale e ele responde na hora. Ligue a câmera e pergunte sobre o que está na sua frente. |
+| 📞 **Chamada** | Fale e ele responde na hora, reagindo ao assunto. Ligue a câmera e pergunte sobre o que está na sua frente. |
 | 🔔 **Para você** | Você conta os assuntos, o Ally lê os sites de notícias e avisa no celular só o que interessa. |
 | 📝 **Agenda e notas** | Iguais no celular e no PC. Grave um áudio e ele vira nota. |
 | 🌍 **Tradutor** | Mais de 100 línguas na lista, e você pode escrever qualquer outra. |
-| 🖥️ **Meu PC** | Abra programas, controle a música, acompanhe os agentes, suspenda ou desligue e peça coisas ao Ally do PC. |
+| 🖥️ **Meu PC** | Veja e controle a tela, abra programas, cuide da música e das luzes, acompanhe os agentes e peça coisas ao Ally do PC. |
+| 🤖 **Nanobots** | Dividem um trabalho grande entre eles, no celular ou no PC. |
 | 👤 **Perfil** | Seu plano, seus créditos e suas estatísticas. |
-
-<div align="center">
-<img src="assets/mobile-telas.png" alt="Início, conversa, chamada com câmera, Meu PC e perfil" width="100%">
-</div>
 
 <br>
 
