@@ -29,8 +29,8 @@
 O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, ele mora numa ilha discreta no topo da tela. No Android, ele vai junto no seu bolso. Você chama e ele **conversa, pesquisa, organiza o seu dia e executa tarefas no seu PC**.
 
 <div align="center">
-<a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4"><img src="assets/ally-apresentacao.webp" alt="Apresentação do Ally: a plateia de Allys em 3D e o Ally se apresentando" width="100%"></a>
-<br><b><a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4">▶ Assistir com som (1 min 25 s)</a></b>
+<a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4"><img src="assets/ally-apresentacao.webp" alt="Apresentação do Ally: ele explica o que faz, com a tela do PC e a do celular lado a lado" width="100%"></a>
+<br><b><a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4">▶ Assistir com som (1 min 47 s)</a></b>
 </div>
 
 <br>
@@ -159,7 +159,7 @@ O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressõ
 
 </details>
 
-<sub>As novidades do PC fazem parte da versão 0.9.15, e as do celular, da 0.9.1.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.15, e as do celular, da 0.9.2.</sub>
 
 <br>
 
