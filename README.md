@@ -54,48 +54,48 @@ O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, el
 </tr>
 </table>
 
-O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressões e 40 transições. Ele escolhe sozinho o que combina com o momento e passa de um movimento para o outro sem trancos.
+O Ally 3D ganhou **313 variações**: 105 comportamentos, 100 gestos, 68 expressões e 40 transições. Ele escolhe sozinho o que combina com o momento e passa de um movimento para o outro sem trancos.
 
 ### No celular
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-chamada.webp" alt="Chamada com o Ally reagindo a música, comida e comemoração" width="100%">
+<img src="assets/n-chamada.webp" alt="Chamada com o Ally reagindo a música, comida e comemoração" width="100%">
 <br><b>Chamada que sente o assunto</b><br><sub>Roupa, rosto, gestos e luz mudam conforme a conversa.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-meupc.webp" alt="Meu PC com música, atalhos e luzes" width="100%">
+<img src="assets/n-meupc.webp" alt="Meu PC com música, atalhos e luzes" width="100%">
 <br><b>Meu PC completo</b><br><sub>Música com capa, som, luzes, programas, agentes e bloqueio.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-controle.webp" alt="Tela do PC no celular, em pé e em tela cheia" width="100%">
+<img src="assets/n-controle.webp" alt="Tela do PC no celular, em pé e em tela cheia" width="100%">
 <br><b>Controle do PC com o dedo</b><br><sub>Toque, ponteiro, zoom, teclado e tela cheia.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-agentes.webp" alt="Conversa ao vivo com um agente de código e o arquivo mudado" width="100%">
+<img src="assets/n-agentes.webp" alt="Conversa ao vivo com um agente de código e o arquivo mudado" width="100%">
 <br><b>Agentes de código ao vivo</b><br><sub>Acompanhe a conversa, veja o que mudou e mande a próxima ordem.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-nanobots.webp" alt="Nanobots dividindo um trabalho" width="100%">
+<img src="assets/n-nanobots.webp" alt="Nanobots dividindo um trabalho" width="100%">
 <br><b>Nanobots</b><br><sub>Vários ajudantes dividem um trabalho grande, no celular ou no PC.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-agenda.webp" alt="Agenda com o mês inteiro" width="100%">
+<img src="assets/n-agenda.webp" alt="Agenda com o mês inteiro" width="100%">
 <br><b>Agenda do mês</b><br><sub>Compromissos, contas e rotinas no mesmo calendário.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-paravoce.webp" alt="Notícias com imagem, e uma sendo apagada com o dedo" width="100%">
+<img src="assets/n-paravoce.webp" alt="Notícias com imagem, e uma sendo apagada com o dedo" width="100%">
 <br><b>Para você</b><br><sub>Notícias com imagem, para ouvir, filtrar ou apagar com o dedo.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-clipboard.webp" alt="Texto copiado no celular aparecendo no PC" width="100%">
+<img src="assets/n-clipboard.webp" alt="Texto copiado no celular aparecendo no PC" width="100%">
 <br><b>Copia no celular, cola no PC</b><br><sub>O clipboard agora vai nos dois sentidos.</sub>
 </td>
 </tr>
@@ -106,21 +106,21 @@ O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressõ
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/novo-estatisticas.webp" alt="Estatísticas do PC, do celular e dos dois juntos" width="100%">
+<img src="assets/n-estatisticas.webp" alt="Estatísticas do PC, do celular e dos dois juntos" width="100%">
 <br><b>Estatísticas do celular no PC</b><br><sub>Veja cada um ou os dois somados. O tempo dos apps só aparece se você ligar.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/pet-janelas.gif" alt="O Pet Ally andando na barra de tarefas e pulando em cima das janelas" width="100%">
+<img src="assets/n-pet.webp" alt="O Pet Ally pulando em cima das janelas" width="100%">
 <br><b>Um pet que mora na sua tela</b><br><sub>Anda na barra de tarefas, sobe nas janelas e acompanha quando você arrasta uma.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-clipboard.gif" alt="Textos copiados entrando numa lista, um deles fixado" width="100%">
+<img src="assets/n-clipia.webp" alt="Textos copiados entrando na lista, e um deles resumido" width="100%">
 <br><b>Clipboard IA</b><br><sub>Guarda o que você copia. Fixe o que importa; o resto some em 5 dias. Senhas e chaves ficam de fora.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-luzes.gif" alt="Ventoinhas trocando de cor" width="100%">
+<img src="assets/n-luzes.webp" alt="As luzes do PC trocando de cor" width="100%">
 <br><b>Luzes do PC</b><br><sub>Peça uma cor para as ventoinhas e os LEDs (com o OpenRGB).</sub>
 </td>
 </tr>
@@ -165,46 +165,155 @@ O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressõ
 
 ## 🎬 As áreas do Ally
 
+Cada animação mostra a tela da área, com dados de exemplo. Embaixo está onde ela existe: no PC, no celular ou nos dois.
+
+### Assistente
+
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-voz.gif" alt="Animação da área Voz" width="100%">
-<br><b>Voz</b><br><sub>Peça do seu jeito. Ele ouve, entende e faz.</sub>
+<img src="assets/a-chat.webp" alt="Chat: a tela da área em uso" width="100%">
+<br><b>Chat</b><br><sub>Peça por texto. Ele conversa, pesquisa e já marca o que você pediu.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-tradutor.gif" alt="Animação da área Tradutor ao vivo" width="100%">
-<br><b>Tradutor ao vivo</b><br><sub>Legenda na ilha o que os outros falam no Discord, no Meet ou em qualquer chamada.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<img src="assets/area-notekeeper.gif" alt="Animação da área Notekeeper" width="100%">
-<br><b>Notekeeper</b><br><sub>Ouve a reunião e entrega resumo, decisões e tarefas.</sub>
-</td>
-<td width="50%" align="center" valign="top">
-<img src="assets/area-tutor.gif" alt="Animação da área Tutor" width="100%">
-<br><b>Tutor</b><br><sub>Cursos de idiomas e matérias, com lições, nota e revisão.</sub>
+<img src="assets/a-voz.webp" alt="Voz: a tela da área em uso" width="100%">
+<br><b>Voz</b><br><sub>Peça do seu jeito. Ele ouve, entende, responde em voz alta e faz.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-agentes.gif" alt="Animação da área Agentes" width="100%">
-<br><b>Agentes</b><br><sub>Trabalham em segundo plano e pedem o seu sim nas ações sensíveis.</sub>
+<img src="assets/a-tradutor.webp" alt="Tradutor: a tela da área em uso" width="100%">
+<br><b>Tradutor</b><br><sub>No PC, põe legenda na chamada ao vivo. No celular, traduz o que você fala ou escreve.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="assets/area-cerebro.gif" alt="Animação da área Cérebro" width="100%">
-<br><b>Cérebro</b><br><sub>Liga notas, projetos e conversas num mapa de conhecimento.</sub>
+<img src="assets/a-foto.webp" alt="Foto e câmera: a tela da área em uso" width="100%">
+<br><b>Foto e câmera</b><br><sub>Mande uma foto ou mostre pela câmera, e pergunte sobre ela.</sub><br><sub><b>🖥️ No PC e 📱 no celular. Câmera ao vivo, só no celular</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-imagens.webp" alt="Imagens e vídeos: a tela da área em uso" width="100%">
+<br><b>Imagens e vídeos</b><br><sub>Descreva a cena e ela aparece pronta na conversa.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-ilha.webp" alt="A ilha: a tela da área em uso" width="100%">
+<br><b>A ilha</b><br><sub>Fica no topo da tela com avisos, timers e atalhos, mesmo com outro app aberto.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
 </td>
 </tr>
 </table>
 
-<div align="center"><sub>Animações ilustrativas de cada área.</sub></div>
+### Trabalho e estudo
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-agentes.webp" alt="Agentes de código: a tela da área em uso" width="100%">
+<br><b>Agentes de código</b><br><sub>Claude Code, Codex e outros programam, e pedem o seu sim nas ações sensíveis.</sub><br><sub><b>🖥️ No PC e 📱 no celular. Quem trabalha é o PC</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-nanobots.webp" alt="Nanobots: a tela da área em uso" width="100%">
+<br><b>Nanobots</b><br><sub>Vários ajudantes dividem um trabalho grande e juntam tudo numa resposta.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-notekeeper.webp" alt="Notekeeper: a tela da área em uso" width="100%">
+<br><b>Notekeeper</b><br><sub>Ouve a reunião e entrega resumo, decisões e tarefas.</sub><br><sub><b>🖥️ Só no PC</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-notas.webp" alt="Anotações: a tela da área em uso" width="100%">
+<br><b>Anotações</b><br><sub>Escreva, dite ou grave um áudio. A mesma nota abre nos dois.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-tutor.webp" alt="Tutor: a tela da área em uso" width="100%">
+<br><b>Tutor</b><br><sub>Cursos de idiomas e matérias, com lições curtas, nota e revisão.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-cerebro.webp" alt="Cérebro: a tela da área em uso" width="100%">
+<br><b>Cérebro</b><br><sub>Um mapa do que ele aprendeu sobre você. Dá para corrigir e apagar.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+</tr>
+</table>
+
+### Dia a dia
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-agenda.webp" alt="Agenda: a tela da área em uso" width="100%">
+<br><b>Agenda</b><br><sub>Compromissos e lembretes iguais nos dois.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-rotinas.webp" alt="Rotinas: a tela da área em uso" width="100%">
+<br><b>Rotinas</b><br><sub>Tarefas que rodam sozinhas na hora certa, como o resumo da manhã.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-economia.webp" alt="Economia: a tela da área em uso" width="100%">
+<br><b>Economia</b><br><sub>Diga o que gastou e veja quanto ainda dá para gastar por dia.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-cozinha.webp" alt="Cozinha: a tela da área em uso" width="100%">
+<br><b>Cozinha</b><br><sub>Receitas com o que você tem em casa, passo a passo e lista de compras.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-treino.webp" alt="Treino: a tela da área em uso" width="100%">
+<br><b>Treino</b><br><sub>Lê a ficha do seu professor e conta as séries e o descanso.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/n-paravoce.webp" alt="Para você: a tela da área em uso" width="100%">
+<br><b>Para você</b><br><sub>Só as notícias dos assuntos que você escolheu, com resumo e áudio.</sub><br><sub><b>📱 Só no celular</b></sub>
+</td>
+</tr>
+</table>
+
+### Casa, música e jogos
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-casa.webp" alt="Casa: a tela da área em uso" width="100%">
+<br><b>Casa</b><br><sub>Ar-condicionado, luzes e tomadas da sua casa.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/n-luzes.webp" alt="Luzes do PC: a tela da área em uso" width="100%">
+<br><b>Luzes do PC</b><br><sub>Muda a cor das ventoinhas e dos LEDs, com o OpenRGB.</sub><br><sub><b>🖥️ No PC e 📱 no celular. As luzes são do PC</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-musica.webp" alt="Música: a tela da área em uso" width="100%">
+<br><b>Música</b><br><sub>Capa, letra e controles na ilha, e pedidos por voz.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-jogo.webp" alt="Modo jogo: a tela da área em uso" width="100%">
+<br><b>Modo jogo</b><br><sub>Reconhece o jogo, marca o tempo, salva clipes e segura os avisos.</sub><br><sub><b>🖥️ Só no PC</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/n-clipia.webp" alt="Clipboard IA: a tela da área em uso" width="100%">
+<br><b>Clipboard IA</b><br><sub>Guarda o que você copia, resume, traduz e passa de um para o outro.</sub><br><sub><b>🖥️ No PC e 📱 no celular</b></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/n-pet.webp" alt="Pet Ally: a tela da área em uso" width="100%">
+<br><b>Pet Ally</b><br><sub>Um Ally que anda pela sua tela, sobe nas janelas e tem o próprio quarto.</sub><br><sub><b>🖥️ Só no PC</b></sub>
+</td>
+</tr>
+</table>
 
 <br>
 
 ### 🫧 O mascote
 
 Na primeira vez, um Ally em 3D aparece na tela e apresenta cada área: acena, aponta, gesticula e comemora no fim. Você escolhe entre **risole** (igual à logo) e **bolinha**.
+
+São **313 variações do Ally**, entre gestos, expressões, comportamentos e transições.
 
 <div align="center">
 <img src="assets/ally-movimentos.webp" alt="Uma plateia de Allys em 3D, cada um com um movimento e uma roupa" width="100%">
@@ -300,7 +409,7 @@ O Ally também cabe no bolso. Ele funciona sozinho, com a sua conta, e fica aind
 ## 🔗 PC e celular juntos
 
 <div align="center">
-<img src="assets/area-connect.gif" alt="PC e celular mostrando o mesmo número e trocando dados cifrados" width="640">
+<img src="assets/conectar.webp" alt="O celular lê o código do PC, e os dois mostram o mesmo número" width="100%">
 </div>
 
 1. No PC, abra **Configurações → Ally Connect** e clique em **Conectar meu celular**.
