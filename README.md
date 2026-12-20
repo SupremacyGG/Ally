@@ -30,7 +30,7 @@ O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, el
 
 <div align="center">
 <a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4"><img src="assets/ally-apresentacao.webp" alt="Apresentação do Ally: ele explica o que faz, com a tela do PC e a do celular lado a lado" width="100%"></a>
-<br><b><a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4">▶ Assistir com som (1 min 47 s)</a></b>
+<br><b><a href="https://github.com/SupremacyGG/Ally/blob/main/assets/ally-apresentacao.mp4">▶ Assistir com som (3 min 29 s)</a></b>
 </div>
 
 <br>
