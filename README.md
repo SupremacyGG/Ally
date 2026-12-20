@@ -47,9 +47,12 @@ O **Supremacy Ally** é um assistente de IA com dois olhinhos. No computador, el
 
 ### Um Ally muito mais vivo
 
-<div align="center">
-<img src="assets/ally-movimentos.webp" alt="Uma plateia de Allys em 3D, cada um com um movimento e uma roupa" width="100%">
-</div>
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/ally-expressoes.webp" alt="As expressões do Ally" width="100%"><br><b>68 expressões</b><br><sub>Do riso com lágrimas ao olhar pidão.</sub></td>
+<td width="50%" align="center" valign="top"><img src="assets/ally-roupas.webp" alt="As roupas do Ally" width="100%"><br><b>22 roupas</b><br><sub>Algumas combinam com a aula, outras são só pela graça.</sub></td>
+</tr>
+</table>
 
 O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressões e 40 transições. Ele escolhe sozinho o que combina com o momento e passa de um movimento para o outro sem trancos.
 
@@ -203,12 +206,9 @@ O Ally 3D ganhou **313 variantes**: 105 comportamentos, 100 gestos, 68 expressõ
 
 Na primeira vez, um Ally em 3D aparece na tela e apresenta cada área: acena, aponta, gesticula e comemora no fim. Você escolhe entre **risole** (igual à logo) e **bolinha**.
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top"><img src="assets/ally-expressoes.webp" alt="As expressões do Ally" width="100%"><br><b>68 expressões</b><br><sub>Do riso com lágrimas ao olhar pidão.</sub></td>
-<td width="50%" align="center" valign="top"><img src="assets/ally-roupas.webp" alt="As roupas do Ally" width="100%"><br><b>22 roupas</b><br><sub>Algumas combinam com a aula, outras são só pela graça.</sub></td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/ally-movimentos.webp" alt="Uma plateia de Allys em 3D, cada um com um movimento e uma roupa" width="100%">
+</div>
 
 <br>
 
