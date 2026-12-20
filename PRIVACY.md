@@ -75,7 +75,7 @@ No aplicativo para Android:
 - **Microfone e câmera** só funcionam quando você usa. Na chamada com a câmera ligada, as imagens vão para o provedor de IA escolhido, para ele poder responder;
 - **Para você** lê sites de notícias públicos, e os assuntos que você escolheu vão para o provedor de IA separar o que interessa.
 
-Quando você conecta o celular ao PC, os dados trocados (pedidos, agenda, notas, contas, cozinha, treino, rotinas, memórias que não são sensíveis, textos copiados e, se você pedir, a configuração da IA) vão **cifrados de ponta a ponta**. Na mesma rede, eles vão direto de um para o outro. Fora de casa, passam pelo servidor da Supremacy, que não consegue ler o conteúdo. Você pode desligar o uso fora de casa ou remover o celular em **Configurações → Ally Connect**.
+Quando você conecta o celular ao PC, os dados trocados (pedidos, agenda, notas, contas, cozinha, treino, rotinas, memórias que não são sensíveis, textos copiados, estatísticas de uso do Ally no celular e, se você pedir, a configuração da IA, os aparelhos da casa e o tempo de uso dos aplicativos do celular) vão **cifrados de ponta a ponta**. Na mesma rede, eles vão direto de um para o outro. Fora de casa, passam pelo servidor da Supremacy, que não consegue ler o conteúdo. O tempo dos aplicativos vem desligado e, em **Perfil → Estatísticas**, dá para parar de mostrar as estatísticas do celular no PC, o que também apaga as que já estavam lá. Você pode desligar o uso fora de casa ou remover o celular em **Configurações → Ally Connect**.
 
 ## 6. Serviços de terceiros
 
