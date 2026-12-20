@@ -22,6 +22,8 @@ Ficam salvos **somente no seu computador**:
 
 Você pode apagar tudo isso quando quiser em **Configurações → Privacidade → Apagar dados locais**, ou desinstalando o app.
 
+O que é de dinheiro e de saúde fica cifrado. **Atualizar o Ally não apaga nada disso.**
+
 ## 2. O que sai do seu PC, e só quando precisa
 
 | Situação | Para onde vai | O que vai |
@@ -31,19 +33,24 @@ Você pode apagar tudo isso quando quiser em **Configurações → Privacidade �
 | Você fala com o Ally | O provedor de voz escolhido | O áudio do comando |
 | Você usa voz offline (Parakeet) | **Nada sai do PC** | — |
 | Você pede uma ação que precisa ver a tela | O provedor de IA escolhido | A captura de tela daquela ação |
+| Você abre a letra de uma música | Um serviço público de letras | O nome da música e do artista |
 | Você conecta uma integração (Spotify, Notion, GitHub…) | O serviço que você conectou | Só o necessário para a ação pedida |
 
 Capturas de tela **nunca** são enviadas em segundo plano: só quando você pede algo que depende delas.
 
-## 3. Conta Supremacy e beta fechada
+## 3. Conta Supremacy ou o seu provedor
 
-Para liberar o acesso à beta, o Ally conversa com o servidor da Supremacy (`api.supremacyhub.site`) e envia:
+Você usa o Ally com uma **conta Supremacy**, com ou sem plano, ou com o **seu próprio provedor de IA**. Não é preciso convite.
 
-- O **código de convite** ou a confirmação da sua conta Supremacy;
-- Um **identificador do dispositivo** gerado a partir de um código aleatório (hash irreversível, sem nome, e-mail ou arquivos);
-- A licença da beta, renovada a cada poucos dias.
+**Com a conta Supremacy**, o Ally conversa com o nosso servidor (`api.supremacyhub.site`):
 
-Quando você usa **"Tenho plano Supremacy"**, o site cria uma chave própria chamada *Supremacy Ally* na sua conta. Você pode revogá-la a qualquer momento no painel do Jarvis, e o Ally perde o acesso na hora.
+- O site cria uma chave própria chamada *Supremacy Ally* na sua conta. Você pode revogá-la quando quiser no painel do Jarvis;
+- O PC envia um **identificador do dispositivo**, feito de um código aleatório (hash irreversível, sem nome, e-mail ou arquivos);
+- Cada pedido passa pelo servidor, que confere os créditos e chama a IA. Fica guardado o consumo;
+- **Conversas em todos os aparelhos:** para as conversas aparecerem iguais no PC, no celular e no site, o texto delas fica na sua conta Supremacy, inclusive o das respondidas por outra IA, e sai de lá 30 dias depois do último uso. Fotos e arquivos não vão. Apagar em um aparelho apaga em todos, e dá para desligar em **Configurações → Privacidade** no PC e em **Ajustes** no celular.
+- **Denunciar e apagar a conta:** denunciar uma resposta envia à Supremacy só aquela resposta e o motivo. Para apagar a conta inteira, use **Conta → Apagar a conta** no PC, **Perfil → Apagar a conta** no celular ou [supremacyhub.site/excluir-conta](https://supremacyhub.site/excluir-conta): você tem 7 dias para desistir, e registros de compra ficam, sem o seu nome, pelo tempo que a lei pede.
+
+**Com o seu próprio provedor**, os pedidos vão direto do seu aparelho para ele e não passam pela Supremacy.
 
 O endereço IP das requisições é usado apenas para **limitar abusos** (proteção contra excesso de requisições) e não é vendido nem usado para publicidade.
 
@@ -59,12 +66,16 @@ A partir da versão 0.9.7 do PC, os relatórios de erro também **vêm desligado
 
 No aplicativo para Android:
 
-- **Conversas, notas e preferências** ficam no celular, e o backup automático do Android fica desligado para elas. Desinstalar o app apaga tudo;
+- **Conversas, notas, contas, cozinha, treino, memórias e preferências** ficam no celular. Atualizar o app não apaga nada. O backup automático do Android fica desligado, e desinstalar o app apaga tudo;
+- O que é de dinheiro, de alergia e da ficha de saúde fica **cifrado**;
+- **Cérebro:** o Ally pode aprender o que você conta nas conversas. Ele não guarda saúde nem dinheiro sem você pedir, e dá para ver, corrigir, apagar e desligar;
+- **Ilha por cima dos outros apps:** vem desligada. Com a música ligada, o Android pede o acesso às notificações, usado só para ver a música, os timers e os avisos do próprio Ally. Para mostrar a letra, o nome da música e o do artista são consultados no lrclib.net, e dá para desligar. Os avisos dos outros apps não são guardados nem enviados. A palavra de ativação também vem desligada;
+- **Aparelhos da casa** são controlados direto do celular, e os acessos ficam cifrados;
 - **Chaves de API** ficam no cofre do próprio Android;
 - **Microfone e câmera** só funcionam quando você usa. Na chamada com a câmera ligada, as imagens vão para o provedor de IA escolhido, para ele poder responder;
 - **Para você** lê sites de notícias públicos, e os assuntos que você escolheu vão para o provedor de IA separar o que interessa.
 
-Quando você conecta o celular ao PC, os dados trocados (pedidos, agenda, notas e, se você pedir, a configuração da IA) vão **cifrados de ponta a ponta**. Na mesma rede, eles vão direto de um para o outro. Fora de casa, passam pelo servidor da Supremacy, que não consegue ler o conteúdo. Você pode desligar o uso fora de casa ou remover o celular em **Configurações → Ally Connect**.
+Quando você conecta o celular ao PC, os dados trocados (pedidos, agenda, notas, contas, cozinha, treino, rotinas, memórias que não são sensíveis, textos copiados e, se você pedir, a configuração da IA) vão **cifrados de ponta a ponta**. Na mesma rede, eles vão direto de um para o outro. Fora de casa, passam pelo servidor da Supremacy, que não consegue ler o conteúdo. Você pode desligar o uso fora de casa ou remover o celular em **Configurações → Ally Connect**.
 
 ## 6. Serviços de terceiros
 
@@ -77,7 +88,7 @@ Você pode, a qualquer momento:
 - **Ver e apagar** seus dados locais pelo próprio app;
 - **Revogar** a chave do Ally no painel do Jarvis;
 - **Desligar** permissões, integrações e estatísticas;
-- Pedir informações ou a exclusão dos dados da beta guardados no servidor (convite e ativação), pelo [Discord da Supremacy](https://supremacyhub.site).
+- Pedir informações ou a exclusão dos dados guardados no servidor, pelo [Discord da Supremacy](https://supremacyhub.site).
 
 Tratamos os dados de acordo com a **Lei Geral de Proteção de Dados (LGPD — Lei 13.709/2018)**.
 

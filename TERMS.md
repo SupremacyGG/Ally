@@ -12,14 +12,12 @@ Ao instalar ou usar o **Supremacy Ally**, você concorda com estes termos. Leia 
 
 ## 1. O que é o Ally
 
-O Supremacy Ally é um assistente de IA para Windows. Ele conversa por texto e voz e pode **abrir apps, controlar janelas, mexer em arquivos das pastas que você liberar e executar ações no seu PC**, sempre dentro das permissões que você definir.
+O Supremacy Ally é um assistente de IA para Windows e Android. Ele conversa por texto e voz e pode **abrir apps, controlar janelas, mexer em arquivos das pastas que você liberar e executar ações no seu PC**, sempre dentro das permissões que você definir.
 
-## 2. Beta fechada
+## 2. Como usar
 
-- O Ally está em **fase beta**: pode ter bugs, mudar sem aviso, ficar instável ou ter recursos removidos.
-- O acesso é liberado por **código de convite** ou por um **plano Supremacy elegível** (VIP Gold ou superior).
-- Cada convite libera **um computador**, é **pessoal e intransferível**, e pode ser revogado em caso de abuso, revenda ou compartilhamento.
-- A beta pode ser encerrada a qualquer momento. Ao final, o acesso pode passar a depender de uma versão nova ou de um plano.
+- Você entra com uma **conta Supremacy**, com ou sem plano, ou usa o **seu próprio provedor de IA**. Não é preciso convite.
+- O Ally está em **fase beta**: pode ter falhas, mudar ou ter recursos removidos.
 
 ## 3. Suas responsabilidades
 
@@ -32,9 +30,11 @@ O Supremacy Ally é um assistente de IA para Windows. Ele conversa por texto e v
 
 As respostas são geradas por modelos de inteligência artificial e **podem conter erros**. Confira informações importantes (saúde, finanças, assuntos jurídicos e afins) antes de agir com base nelas.
 
+O treino e a cozinha dão sugestões gerais e não substituem um médico, nutricionista ou educador físico.
+
 ## 5. Planos, limites e créditos
 
-Quem usa o Ally pela conta Supremacy segue os **limites e créditos do próprio plano**. Os planos são regidos pelos termos do site [supremacyhub.site](https://supremacyhub.site).
+Quem usa o Ally pela conta Supremacy segue os **limites e créditos do próprio plano**. Com o seu próprio provedor, os custos e as regras são os dele. Usar outra IA no Ally pode pedir um desbloqueio pago uma única vez. Esse desbloqueio e as roupas pagas do Ally valem para a conta, no PC e no celular. As compras são feitas no site e seguem os termos dele. Códigos de sorteio ou de presente valem uma vez, em uma conta, e não viram dinheiro. Os planos são regidos pelos termos do site [supremacyhub.site](https://supremacyhub.site).
 
 ## 6. Serviços de terceiros
 
