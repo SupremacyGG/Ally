@@ -92,7 +92,7 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<sub>As novidades do PC fazem parte da versão 0.9.14, e as do celular, da 0.9.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.15, e as do celular, da 0.9.1.</sub>
 
 <br>
 
