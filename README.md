@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/status-beta_fechada-7a88ff?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/status-beta-7a88ff?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Windows-10_|_11_(64_bits)-f7f8fa?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Android-64_bits-5cc48c?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/idiomas-PT_|_EN_|_ES_|_RU-f7f8fa?style=flat-square&labelColor=16161b">
@@ -18,7 +18,7 @@
 
 <br><br>
 
-**[Novidades](#-novidades)** · **[As áreas](#-as-áreas-do-ally)** · **[No celular](#-ally-mobile)** · **[PC + celular](#-pc-e-celular-juntos)** · **[Instalar](#-instalação-no-windows)** · **[Entrar na beta](#-como-entrar-na-beta)** · **[Primeiros passos](#-primeiros-passos)** · **[Segurança](#-segurança)** · **[FAQ](#-perguntas-frequentes)** · **[Problemas](#-solução-de-problemas)** · **[Privacidade](PRIVACY.md)** · **[Termos](TERMS.md)**
+**[Novidades](#-novidades)** · **[As áreas](#-as-áreas-do-ally)** · **[No celular](#-ally-mobile)** · **[PC + celular](#-pc-e-celular-juntos)** · **[Instalar](#-instalação-no-windows)** · **[Como entrar](#-como-entrar)** · **[Primeiros passos](#-primeiros-passos)** · **[Segurança](#-segurança)** · **[FAQ](#-perguntas-frequentes)** · **[Problemas](#-solução-de-problemas)** · **[Privacidade](PRIVACY.md)** · **[Termos](TERMS.md)**
 
 </div>
 
@@ -65,6 +65,13 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 </tr>
 </table>
 
+- 🎓 **Tutor novo, no PC e no celular:** lições curtas com exercícios sobre qualquer assunto, revisão do que errou e dias seguidos.
+- 👕 **Roupas do Ally:** ele se veste conforme a aula, e você escolhe o visual.
+- 💬 **Conversas iguais no PC, no celular e no site,** pela conta Supremacy.
+- 🏝️ **Ally na tela do celular:** uma ilha por cima dos outros apps, com música, letra, avisos e timers.
+- 🏠 **A casa pelo celular:** ar-condicionado pelo Wi-Fi e outros aparelhos pelo Home Assistant, sem o PC.
+- 🧠 **Cérebro em pontos:** aprende sozinho nas conversas, e você corrige ou apaga o que quiser.
+- 🔓 **Entrada sem convite,** com a conta Supremacy ou o seu provedor de IA.
 - ⏰ **Rotinas no celular, na hora exata:** com o PC conectado, quem faz é ele. Sem o PC, o celular faz sozinho, mesmo com o app fechado.
 - 💰 **Economia, Cozinha e Treino completos no celular,** sem precisar do PC. O que é de dinheiro e de saúde fica cifrado no aparelho.
 - 🎙️ **Escreva, dite ou converse dentro de cada área do celular,** e desfaça com um toque.
@@ -85,7 +92,7 @@ https://github.com/user-attachments/assets/a6a9ca46-2f84-40da-82a7-dc587b2dfd8d
 - ❄️ **Ar-condicionado Midea** controlado direto pelo Ally.
 - 🖱️ **Cursor próprio:** quando o Ally mexe no PC, ele usa o dele, e uma borda na tela mostra que está trabalhando.
 
-<sub>As novidades do PC fazem parte da versão 0.9.12, e as do celular, da 0.7.</sub>
+<sub>As novidades do PC fazem parte da versão 0.9.13, e as do celular, da 0.8.</sub>
 
 <br>
 
@@ -281,27 +288,21 @@ Depois disso, dá para abrir programas, controlar a música, acompanhar os agent
 |---|---|---|
 | Sistema | Windows 10 64 bits | Windows 11 |
 | Memória | 8 GB | 16 GB (32 GB para IA local) |
-| Internet | Para IA na nuvem e ativação da beta | — |
+| Internet | Para IA na nuvem e para entrar na conta | — |
 | Opcional | Microfone para voz | Placa de vídeo para IA local |
 
 <br>
 
-## 🔑 Como entrar na beta
+## 🔑 Como entrar
 
 Na primeira vez que abrir, o Ally pergunta como você quer usar:
 
-<div align="center">
-<img src="assets/tela-acesso.png" alt="Tela de acesso do Supremacy Ally" width="780">
-</div>
-
-<br>
-
 | | Para quem | Como funciona |
 |---|---|---|
-| ⭐ **Tenho plano Supremacy** | Assinantes **VIP Gold** ou superior | O Ally abre o site, você entra com o Discord e confirma o código. **Sem convite e sem configurar nada.** Usa os limites do seu plano. |
-| 🛠️ **Configuração avançada** | Quem recebeu um **código de convite** | Digite o código (`ALLY-XXXX-XXXX-XXXX`) e use seu próprio provedor de IA ou modelos no seu PC. |
+| ⭐ **Conta Supremacy** | Todo mundo, com ou sem plano | O Ally abre o site, você entra com o Discord e confirma o código. Usa os créditos da sua conta. |
+| 🛠️ **Seu próprio provedor** | Quem já tem chave de IA ou usa IA local | Você escolhe o provedor e o modelo. Os custos dele ficam com você. |
 
-> 🎟️ Cada convite libera **1 computador** e é pessoal. Ainda não tem plano? Conheça o **[Jarvis Ally na Supremacy](https://supremacyhub.site/jarvis)**.
+> 🎟️ Não precisa mais de convite. Para ter mais créditos, conheça os **[planos da Supremacy](https://supremacyhub.site/jarvis)**.
 
 <br>
 
@@ -322,17 +323,12 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 
 <details>
 <summary><b>O Ally é gratuito?</b></summary>
-<br>Durante a beta, o acesso é por convite ou pelo plano Supremacy. Na configuração avançada você usa a sua própria chave de provedor ou uma IA local, e os custos do provedor ficam com você.
+<br>Baixar e entrar é grátis. A conta Supremacy começa com alguns créditos, e os planos dão mais. Com a sua própria chave de provedor, os custos dela ficam com você.
 </details>
 
 <details>
 <summary><b>Meus dados vão para algum lugar?</b></summary>
-<br>Conversas, notas e configurações ficam no seu PC. Só a mensagem que você manda vai para o provedor de IA escolhido. Com IA local e voz offline, nada sai do computador. Veja a <a href="PRIVACY.md">Política de Privacidade</a>.
-</details>
-
-<details>
-<summary><b>Posso usar o mesmo convite em dois PCs?</b></summary>
-<br>Não. Cada convite libera um computador. Reinstalar no mesmo PC continua funcionando.
+<br>Notas e configurações ficam no seu PC. A mensagem que você manda, com o contexto que a resposta precisa, vai para a IA escolhida. Com a conta Supremacy, as conversas também ficam nela para aparecer nos seus aparelhos, e dá para desligar. Veja a <a href="PRIVACY.md">Política de Privacidade</a>.
 </details>
 
 <details>
@@ -346,13 +342,18 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 </details>
 
 <details>
+<summary><b>Como apago a minha conta?</b></summary>
+<br>No app, em <i>Conta</i> (PC) ou <i>Perfil</i> (celular), ou em <a href="https://supremacyhub.site/excluir-conta">supremacyhub.site/excluir-conta</a>. Você tem 7 dias para desistir.
+</details>
+
+<details>
 <summary><b>Como desconecto minha conta Supremacy?</b></summary>
 <br>Revogue a chave <i>Supremacy Ally</i> no painel do Jarvis, em supremacyhub.site. O app perde o acesso na hora.
 </details>
 
 <details>
 <summary><b>O app atualiza sozinho?</b></summary>
-<br>Novas versões são publicadas em <a href="https://github.com/SupremacyGG/Ally/releases">Releases</a>. Baixe e instale por cima: suas configurações são mantidas. No celular é igual, com o APK novo.
+<br>Sim. O do PC baixa a versão nova e instala quando você fecha o app. O do celular avisa e instala com um toque. Suas configurações são mantidas. As versões ficam em <a href="https://github.com/SupremacyGG/Ally/releases">Releases</a>.
 </details>
 
 <br>
@@ -362,11 +363,8 @@ Na primeira vez que abrir, o Ally pergunta como você quer usar:
 | Problema | O que fazer |
 |---|---|
 | "O Windows protegeu o computador" | Clique em **Mais informações → Executar assim mesmo**. |
-| "Convite inválido, esgotado ou expirado" | Confira o código, com os hífens. Se foi usado em outro PC, peça um novo. |
 | A página de conexão não confirma | Entre na sua conta pelo botão **Entrar com Discord** na própria página e confirme de novo. O código vale 10 minutos. |
-| "Exclusivo para VIP Gold ou superior" | Seu plano não inclui o Ally: use um convite em *Configuração avançada* ou veja os planos. |
 | O Ally não ouve a palavra de ativação | Confira a permissão de microfone em *Configurações → Permissões* e o dispositivo em *Configurações → Voz*. |
-| Sem internet, o app fecha a beta | A licença funciona alguns dias offline. Reconecte para renovar. |
 
 Não resolveu? Abra uma **[issue](https://github.com/SupremacyGG/Ally/issues)** descrevendo o que aconteceu, ou fale com a gente no **[Discord](https://discord.gg/uEuBmPuXUQ)**.
 
