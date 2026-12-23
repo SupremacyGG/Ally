@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📜 Termos de Uso — Supremacy Ally (Beta)
+# 📜 Termos de Uso — Supremacy Ally
 
 <sub>Última atualização: dezembro de 2026</sub>
 
@@ -17,7 +17,7 @@ O Supremacy Ally é um assistente de IA para Windows e Android. Ele conversa por
 ## 2. Como usar
 
 - Você entra com uma **conta Supremacy**, com ou sem plano, ou usa o **seu próprio provedor de IA**. Não é preciso convite.
-- O Ally está em **fase beta**: pode ter falhas, mudar ou ter recursos removidos.
+- O Ally pode ter falhas, mudar ou ter recursos removidos.
 
 ## 3. Suas responsabilidades
 
@@ -46,7 +46,7 @@ O Ally, sua marca, visual e código pertencem à Supremacy. É proibido **copiar
 
 ## 8. Garantia e responsabilidade
 
-O Ally é fornecido **"como está"**, especialmente durante a beta. Na medida permitida pela lei, a Supremacy não se responsabiliza por perdas de dados, danos indiretos ou prejuízos decorrentes do uso do app ou de ações que você aprovou.
+O Ally é fornecido **"como está"**. Na medida permitida pela lei, a Supremacy não se responsabiliza por perdas de dados, danos indiretos ou prejuízos decorrentes do uso do app ou de ações que você aprovou.
 
 ## 9. Privacidade
 
