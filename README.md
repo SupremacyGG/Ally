@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/status-beta-7a88ff?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/versão-1.0-7a88ff?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Windows-10_|_11_(64_bits)-f7f8fa?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Android-64_bits-5cc48c?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/idiomas-PT_|_EN_|_ES_|_RU-f7f8fa?style=flat-square&labelColor=16161b">
@@ -130,6 +130,11 @@ O Ally 3D ganhou **313 variações**: 105 comportamentos, 100 gestos, 68 express
 <summary><b>Tudo o que chegou nas últimas versões</b></summary>
 <br>
 
+- ✅ **Permitir sempre:** libere uma ação uma vez e o Ally não pergunta mais, até você tirar em **Configurações → Permissões**.
+- 👁️ **Screen Vision:** mostre a tela inteira ou só uma janela e converse sobre o que aparece.
+- 📈 **Radar Mercado, no PC e no celular:** moedas, criptos e ações, com sugestões enquanto você digita. É só informação, não recomendação.
+- 🌦️ **Clima ao vivo** de qualquer cidade e pesquisas mais certeiras.
+- 💡 **Luzes do PC:** presets, uma cor ao ligar o PC e teclas pintadas uma por uma.
 - 🎓 **Tutor novo, no PC e no celular:** lições curtas com exercícios sobre qualquer assunto, revisão do que errou e dias seguidos.
 - 👕 **Roupas do Ally:** ele se veste conforme a aula ou o assunto, e você escolhe o visual.
 - 💬 **Conversas iguais no PC, no celular e no site,** pela conta Supremacy.
@@ -159,7 +164,7 @@ O Ally 3D ganhou **313 variações**: 105 comportamentos, 100 gestos, 68 express
 
 </details>
 
-<sub>As novidades do PC fazem parte da versão 0.9.15, e as do celular, da 0.9.2.</sub>
+<sub>A versão atual é a 1.0, no PC e no celular.</sub>
 
 <br>
 
@@ -450,7 +455,7 @@ Depois disso, dá para abrir programas, controlar a música, acompanhar os agent
 
 1. **[Baixe o instalador](https://github.com/SupremacyGG/Ally/releases/latest)**: em *Assets*, clique em `Supremacy.Ally.Setup.exe`.
 2. Abra o arquivo. Se aparecer **"O Windows protegeu o computador"** (SmartScreen), clique em **Mais informações → Executar assim mesmo**.
-   <br><sub>Isso acontece porque o app ainda não tem certificado de assinatura digital, comum em beta. O instalador oficial é sempre o deste repositório.</sub>
+   <br><sub>Isso acontece porque o app ainda não tem certificado de assinatura digital. O instalador oficial é sempre o deste repositório.</sub>
 3. Siga o instalador. O Ally abre sozinho no fim e aparece no topo da tela.
 
 ### Requisitos
