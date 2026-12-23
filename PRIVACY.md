@@ -2,7 +2,7 @@
 
 # 🛡️ Política de Privacidade — Supremacy Ally
 
-<sub>Última atualização: dezembro de 2026 · Versão beta</sub>
+<sub>Última atualização: dezembro de 2026</sub>
 
 </div>
 
@@ -56,7 +56,7 @@ O endereço IP das requisições é usado apenas para **limitar abusos** (prote�
 
 ## 4. Estatísticas anônimas
 
-**Vêm desligadas.** Se você ligar em Configurações → Privacidade, enviamos apenas números de uso agregados (por exemplo: quantas vezes um recurso foi aberto). **Nunca** conversas, arquivos, senhas, áudio ou capturas de tela.
+**Vêm ligadas em novas instalações do aplicativo de PC.** Você pode desligar em Configurações → Privacidade. Enviamos apenas números de uso agregados (por exemplo: quantas vezes um recurso foi aberto). **Nunca** conversas, arquivos, senhas, áudio ou capturas de tela.
 
 ### Relatórios de erro
 
