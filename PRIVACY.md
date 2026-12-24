@@ -72,7 +72,6 @@ No aplicativo para Android:
 - O que é de dinheiro, de alergia e da ficha de saúde fica **cifrado**;
 - **Cérebro:** o Ally pode aprender o que você conta nas conversas. Ele não guarda saúde nem dinheiro sem você pedir, e dá para ver, corrigir, apagar e desligar;
 - **Ilha por cima dos outros apps:** vem desligada. Com a música ligada, o Android pede o acesso às notificações, usado só para ver a música, os timers e os avisos do próprio Ally. Para mostrar a letra, o nome da música e o do artista são consultados no lrclib.net, e dá para desligar. Os avisos dos outros apps não são guardados nem enviados. A palavra de ativação também vem desligada;
-- **Pet por cima dos outros apps:** vem desligado. Usa só a permissão de aparecer sobre os outros apps e não lê o que está na tela;
 - **Aparelhos da casa** são controlados direto do celular, e os acessos ficam cifrados;
 - **Chaves de API** ficam no cofre do próprio Android;
 - **Microfone e câmera** só funcionam quando você usa. Na chamada com a câmera ligada, as imagens vão para o provedor de IA escolhido, para ele poder responder;
