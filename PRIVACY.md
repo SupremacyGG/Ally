@@ -58,6 +58,8 @@ O endereço IP das requisições é usado apenas para **limitar abusos** (prote�
 
 **Vêm ligadas em novas instalações do aplicativo de PC.** Você pode desligar em Configurações → Privacidade. Enviamos apenas números de uso agregados (por exemplo: quantas vezes um recurso foi aberto). **Nunca** conversas, arquivos, senhas, áudio ou capturas de tela.
 
+**No celular, também vêm ligadas**, e o app avisa antes de enviar qualquer coisa. Você pode desligar no aviso ou em Ajustes. Vão só números de uma lista fechada: dias de uso, áreas abertas, quantas missões foram feitas no dia (nunca quais), a faixa da sequência, se houve passeio ou desafio e quais avisos do dia estão ligados. Vão com um código aleatório, trocado a cada 90 dias, e em **Ajustes** dá para apagar o que já foi enviado.
+
 ### Relatórios de erro
 
 A partir da versão 0.9.7 do PC, os relatórios de erro também **vêm desligados**. Se você ligar, vão só o erro, o ponto do código, a versão do Ally e a do sistema. Antes de enviar, o app tira chaves, e-mails, endereços de rede e o seu nome das pastas. Em **Relatar problema**, vai o texto que você escrever e o contato, se você quiser dar um. O endereço IP não é gravado, e os relatórios somem 180 dias depois da última vez que o erro aconteceu.
@@ -70,6 +72,7 @@ No aplicativo para Android:
 - O que é de dinheiro, de alergia e da ficha de saúde fica **cifrado**;
 - **Cérebro:** o Ally pode aprender o que você conta nas conversas. Ele não guarda saúde nem dinheiro sem você pedir, e dá para ver, corrigir, apagar e desligar;
 - **Ilha por cima dos outros apps:** vem desligada. Com a música ligada, o Android pede o acesso às notificações, usado só para ver a música, os timers e os avisos do próprio Ally. Para mostrar a letra, o nome da música e o do artista são consultados no lrclib.net, e dá para desligar. Os avisos dos outros apps não são guardados nem enviados. A palavra de ativação também vem desligada;
+- **Pet por cima dos outros apps:** vem desligado. Usa só a permissão de aparecer sobre os outros apps e não lê o que está na tela;
 - **Aparelhos da casa** são controlados direto do celular, e os acessos ficam cifrados;
 - **Chaves de API** ficam no cofre do próprio Android;
 - **Microfone e câmera** só funcionam quando você usa. Na chamada com a câmera ligada, as imagens vão para o provedor de IA escolhido, para ele poder responder;

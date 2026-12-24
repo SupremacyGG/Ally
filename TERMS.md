@@ -52,7 +52,7 @@ O Ally é fornecido **"como está"**. Na medida permitida pela lei, a Supremacy 
 
 O tratamento dos seus dados está descrito na **[Política de Privacidade](PRIVACY.md)**.
 
-Em novas instalações, o app de PC vem com o envio de **estatísticas anônimas ligado**. São só números de uso, **nunca** conversas, arquivos, senhas, áudio ou capturas de tela. Você pode desligar quando quiser em **Configurações → Privacidade**.
+As **estatísticas anônimas vêm ligadas** em novas instalações do app de PC e também no celular, que avisa antes de enviar qualquer coisa. São só números de uso, **nunca** conversas, arquivos, senhas, áudio ou capturas de tela. Você pode desligar quando quiser, em **Configurações → Privacidade** no PC e em **Ajustes** no celular.
 
 ## 10. Mudanças e contato
 
