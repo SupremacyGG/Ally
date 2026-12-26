@@ -52,6 +52,8 @@ O Ally é fornecido **"como está"**. Na medida permitida pela lei, a Supremacy 
 
 O tratamento dos seus dados está descrito na **[Política de Privacidade](PRIVACY.md)**.
 
+As **estatísticas anônimas vêm ligadas** em novas instalações do app de PC e também no celular, que avisa antes de enviar qualquer coisa. São só números de uso, **nunca** conversas, arquivos, senhas, áudio ou capturas de tela. Você pode desligar quando quiser, em **Configurações → Privacidade** no PC e em **Ajustes** no celular.
+
 ## 10. Mudanças e contato
 
 Estes termos podem ser atualizados em novas versões. Dúvidas, sugestões ou denúncias: [Discord da Supremacy](https://supremacyhub.site) ou [issues do repositório](https://github.com/SupremacyGG/Ally/issues).
