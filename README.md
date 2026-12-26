@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/versão-1.0-7a88ff?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/versão-1.1-7a88ff?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Windows-10_|_11_(64_bits)-f7f8fa?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Android-64_bits-5cc48c?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/idiomas-PT_|_EN_|_ES_|_RU-f7f8fa?style=flat-square&labelColor=16161b">
@@ -164,7 +164,7 @@ O Ally 3D ganhou **313 variações**: 105 comportamentos, 100 gestos, 68 express
 
 </details>
 
-<sub>A versão atual é a 1.0, no PC e no celular.</sub>
+<sub>A versão atual é a 1.1, no PC e no celular.</sub>
 
 <br>
 
