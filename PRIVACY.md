@@ -48,6 +48,7 @@ Você usa o Ally com uma **conta Supremacy**, com ou sem plano, ou com o **seu p
 - O PC envia um **identificador do dispositivo**, feito de um código aleatório (hash irreversível, sem nome, e-mail ou arquivos);
 - Cada pedido passa pelo servidor, que confere os créditos e chama a IA. Fica guardado o consumo;
 - **Conversas em todos os aparelhos:** para as conversas aparecerem iguais no PC, no celular e no site, o texto delas fica na sua conta Supremacy, inclusive o das respondidas por outra IA, e sai de lá 30 dias depois do último uso. Fotos e arquivos não vão. Apagar em um aparelho apaga em todos, e dá para desligar em **Configurações → Privacidade** no PC e em **Ajustes** no celular.
+- **Foguinho e ranking (celular):** só se você convidar ou aceitar um amigo, ou ligar o ranking, vão os dias em que você fez missões e quantas, nunca quais. O amigo vê o seu nome, a sua foto e se você já fez algo no dia. No ranking, quem também ligou vê os seus pontos. Sem amigos, convite aberto ou ranking, esses dias são apagados;
 - **Denunciar e apagar a conta:** denunciar uma resposta envia à Supremacy só aquela resposta e o motivo. Para apagar a conta inteira, use **Conta → Apagar a conta** no PC, **Perfil → Apagar a conta** no celular ou [supremacyhub.site/excluir-conta](https://supremacyhub.site/excluir-conta): você tem 7 dias para desistir, e registros de compra ficam, sem o seu nome, pelo tempo que a lei pede.
 
 **Com o seu próprio provedor**, os pedidos vão direto do seu aparelho para ele e não passam pela Supremacy.
