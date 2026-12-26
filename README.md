@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/versão-1.1-7a88ff?style=flat-square&labelColor=16161b">
+<img src="https://img.shields.io/badge/versão-1.2-7a88ff?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Windows-10_|_11_(64_bits)-f7f8fa?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/Android-64_bits-5cc48c?style=flat-square&labelColor=16161b">
 <img src="https://img.shields.io/badge/idiomas-PT_|_EN_|_ES_|_RU-f7f8fa?style=flat-square&labelColor=16161b">
@@ -130,6 +130,9 @@ O Ally 3D ganhou **313 variações**: 105 comportamentos, 100 gestos, 68 express
 <summary><b>Tudo o que chegou nas últimas versões</b></summary>
 <br>
 
+- 🖱️ **Ally Dive:** o novo jeito de mexer no PC. Ele olha a tela e faz vários passos de uma vez, com um cursor próprio, sem mexer no seu mouse. Esc para tudo.
+- 📁 **Arquivos de verdade:** mover, apagar (para a Lixeira), criar pasta e desfazer, sem nunca substituir um arquivo com o mesmo nome.
+- 🎙️ **Ligação em sincronia:** o Ally só diz que fez depois que a ação termina, e um "sim" vale só para o pedido que você acabou de fazer.
 - ✅ **Permitir sempre:** libere uma ação uma vez e o Ally não pergunta mais, até você tirar em **Configurações → Permissões**.
 - 👁️ **Screen Vision:** mostre a tela inteira ou só uma janela e converse sobre o que aparece.
 - 📈 **Radar Mercado, no PC e no celular:** moedas, criptos e ações, com sugestões enquanto você digita. É só informação, não recomendação.
