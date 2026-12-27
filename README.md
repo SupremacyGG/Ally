@@ -18,12 +18,19 @@
 
 O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto no celular. Você pede com a voz ou por texto, e ele **mexe no computador por você**.
 
-<!-- VÍDEOS: quando os novos ficarem prontos, troque o bloco abaixo por dois links lado a lado:
-     1) o vídeo curto, com o que é único do Ally;  2) o vídeo completo, com todas as áreas. -->
-<div align="center">
-<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@018e20aaf055a10ac79b1d0f20aff924657ea0bd/assets/ally-apresentacao.mp4"><img src="assets/video-capa.png" alt="Assistir à apresentação do Ally" width="52%"></a>
-<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@018e20aaf055a10ac79b1d0f20aff924657ea0bd/assets/ally-apresentacao.mp4">▶ Assistir à apresentação (3 min 29 s)</a></b>
-</div>
+<!-- VÍDEOS: o endereço aponta para um commit; ao trocar um vídeo, troque o código depois de Ally@. -->
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-curto.mp4"><img src="assets/capa-video-curto.jpg" alt="O melhor do Ally" width="100%"></a>
+<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-curto.mp4">▶ O melhor do Ally</a></b><br><sub>1 min 6 s, com som</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-completo.mp4"><img src="assets/capa-video-completo.jpg" alt="Tudo o que o Ally faz" width="100%"></a>
+<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-completo.mp4">▶ Tudo o que o Ally faz</a></b><br><sub>3 min 6 s, com som</sub>
+</td>
+</tr>
+</table>
 <!-- FIM DOS VÍDEOS -->
 
 <br>
