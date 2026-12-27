@@ -22,12 +22,12 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-curto.mp4"><img src="assets/capa-video-curto.jpg" alt="O melhor do Ally" width="100%"></a>
-<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-curto.mp4">▶ O melhor do Ally</a></b><br><sub>1 min 6 s, com som</sub>
+<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@1236595a21fac230b7426aef5ccaff438c60a8f9/assets/ally-video-curto.mp4"><img src="assets/capa-video-curto.jpg" alt="O melhor do Ally" width="100%"></a>
+<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@1236595a21fac230b7426aef5ccaff438c60a8f9/assets/ally-video-curto.mp4">▶ O melhor do Ally</a></b><br><sub>1 min 6 s, com som</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-completo.mp4"><img src="assets/capa-video-completo.jpg" alt="Tudo o que o Ally faz" width="100%"></a>
-<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@42a13d9260cec22178761dcbcede309b33f63037/assets/ally-video-completo.mp4">▶ Tudo o que o Ally faz</a></b><br><sub>3 min 6 s, com som</sub>
+<a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@1236595a21fac230b7426aef5ccaff438c60a8f9/assets/ally-video-completo.mp4"><img src="assets/capa-video-completo.jpg" alt="Tudo o que o Ally faz" width="100%"></a>
+<br><b><a href="https://cdn.jsdelivr.net/gh/SupremacyGG/Ally@1236595a21fac230b7426aef5ccaff438c60a8f9/assets/ally-video-completo.mp4">▶ Tudo o que o Ally faz</a></b><br><sub>3 min 6 s, com som</sub>
 </td>
 </tr>
 </table>
