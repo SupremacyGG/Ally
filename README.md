@@ -79,7 +79,29 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 <br><b>Um pet que mora na sua tela</b><br><sub>No PC, ele sobe nas janelas. No celular, tem missões, minigames e o Foguinho, uma sequência com um amigo.</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/n-modelos.webp" alt="A mesma conversa passando por GPT, Claude e Gemini" width="100%">
+<br><b>Várias IAs numa conversa só</b><br><sub>Claude, GPT, Gemini, Grok e outras. Troque quando quiser, sem mudar de app. Se preferir falar, ligue para o Ally ali mesmo.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-cerebro.webp" alt="O mapa de memórias do Ally em forma de cérebro" width="100%">
+<br><b>Um Cérebro que lembra de você</b><br><sub>Ele aprende com as conversas e mostra tudo num mapa em 3D. Você abre cada memória, corrige ou apaga.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/a-economia.webp" alt="A Economia mostra quanto dá para gastar hoje" width="100%">
+<br><b>Quanto dá para gastar hoje</b><br><sub>Diga &quot;gastei 45 no mercado&quot; e o Ally refaz a conta. Ele também lembra dos boletos e ajuda a guardar dinheiro.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/ally-movimentos.webp" alt="Uma plateia de Allys em 3D, cada um com um gesto e uma roupa" width="100%">
+<br><b>313 jeitos de reagir</b><br><sub>São 100 gestos, 68 expressões, 105 comportamentos e 40 transições. Ele escolhe o que combina com o momento.</sub>
+</td>
+</tr>
 </table>
+
+<sub>Algumas IAs dependem do seu plano ou da sua própria chave. As telas usam dados de exemplo.</sub>
 
 <br>
 
@@ -97,9 +119,9 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 
 ## E o que mais ele faz
 
-- **Conversar:** chat, voz, fotos, imagens por IA e tradutor.
+- **Conversar:** fotos, imagens e vídeos por IA e tradutor.
 - **Trabalhar e estudar:** nanobots, resumo de reuniões, anotações e Tutor.
-- **Cuidar do dia:** agenda, rotinas, gastos, receitas, treino e notícias.
+- **Cuidar do dia:** agenda, rotinas, receitas, treino e notícias.
 - **Casa e lazer:** ar-condicionado, luzes, música e modo jogo.
 
 [Ver todas as áreas, com as telas →](docs/AREAS.md)
