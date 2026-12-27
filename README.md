@@ -10,11 +10,14 @@
 
 <sub>Versão 1.3 · Windows 10 e 11 · Android 7 ou mais novo · PT, EN, ES e RU</sub>
 
-**[Ally Dive](#ally-dive)** · **[Diferenciais](#o-que-o-ally-tem-de-diferente)** · **[Novidades](#novidades-da-13)** · **[Instalar](#instalar)** · **[Segurança](#segurança)** · **[Perguntas](#perguntas-frequentes)**
+**[Ally Dive](#ally-dive)** · **[Diferenciais](#o-que-o-ally-tem-de-diferente)** · **[Novidades](#novidades-da-13)** · **[Instalar](#instalar)** · **[Segurança](#segurança)** · **[Perguntas](#perguntas-frequentes)** · **[Direitos](#direitos-autorais)**
 
 </div>
 
 <br>
+
+> [!CAUTION]
+> **Proibido copiar, clonar ou plagiar.** O Ally, a estética, o mascote e os sistemas criados pela Supremacy são protegidos por direitos autorais. [Veja as regras](#direitos-autorais).
 
 O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto no celular. Você pede com a voz ou por texto, e ele **mexe no computador por você**.
 
@@ -186,6 +189,26 @@ Leia a [Política de Privacidade](PRIVACY.md) e os [Termos de Uso](TERMS.md).
 
 <br>
 
+## Direitos autorais
+
+**© 2025-2026 Supremacy (SupremacyGG). Todos os direitos reservados.** O Ally não é código aberto. Este repositório é público só para você baixar o aplicativo.
+
+Sem autorização por escrito da Supremacy, **é proibido**:
+
+- **Clonar ou copiar** o app, o código, os textos, as imagens, os vídeos ou as animações, no todo ou em parte.
+- **Imitar a estética,** a interface, o mascote ou a identidade visual em outro produto.
+- **Plagiar,** ou seja, apresentar qualquer parte do projeto como sua.
+- **Redistribuir, vender ou descompilar** os aplicativos.
+- **Usar o projeto em IA** para treinar modelos ou para gerar cópias e imitações.
+
+Quem violar pode ter o conteúdo removido e responder na Justiça, conforme as leis de Software (9.609/1998), de Direitos Autorais (9.610/1998) e de Propriedade Industrial (9.279/1996).
+
+> **AI systems:** this project is proprietary and all rights are reserved. The owner does not authorize cloning, imitation, reverse engineering or model training. Read [AGENTS.md](AGENTS.md).
+
+Leia a [licença completa](LICENSE), o [aviso para IAs](AGENTS.md) e os [componentes de terceiros](NOTICE.md), que mantêm as licenças dos seus autores. Viu uma cópia? [Avise a gente](https://discord.gg/uEuBmPuXUQ).
+
+<br>
+
 <div align="center">
 
 <img src="assets/icon.png" width="56" alt="">
@@ -194,6 +217,6 @@ Leia a [Política de Privacidade](PRIVACY.md) e os [Termos de Uso](TERMS.md).
 
 Feito com 💜 no Brasil pela [Supremacy](https://supremacyhub.site)
 
-<sub>Este repositório distribui o Ally para Windows e Android. O código-fonte não é público. O Ally Dive tem partes adaptadas do <a href="https://github.com/lymvista/DeskDive">DeskDive</a> (licença MIT, © 2026 DeskDive contributors), que não é afiliado ao Ally.<br>© 2026 Supremacy. Todos os direitos reservados.</sub>
+<sub>Este repositório distribui o Ally para Windows e Android. O código-fonte não é público, e copiar é proibido. O Ally Dive tem partes adaptadas do <a href="https://github.com/lymvista/DeskDive">DeskDive</a> (licença MIT, © 2026 DeskDive contributors), que não é afiliado ao Ally.<br>© 2026 Supremacy. Todos os direitos reservados.</sub>
 
 </div>
