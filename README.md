@@ -99,6 +99,12 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 <br><b>313 jeitos de reagir</b><br><sub>São 100 gestos, 68 expressões, 105 comportamentos e 40 transições. Ele escolhe o que combina com o momento.</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<img src="assets/a-tutor.webp" alt="O Tutor explica uma lição de Python, faz uma pergunta e comemora o acerto" width="66%">
+<br><b>Um Tutor para aprender qualquer assunto</b><br><sub>De inglês a Python: diga o que quer aprender, e ele monta o curso com lições curtas. Depois corrige, treina o que você errou e conta os seus dias seguidos.</sub>
+</td>
+</tr>
 </table>
 
 <sub>Algumas IAs dependem do seu plano ou da sua própria chave. As telas usam dados de exemplo.</sub>
@@ -120,7 +126,7 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 ## E o que mais ele faz
 
 - **Conversar:** fotos, imagens e vídeos por IA e tradutor.
-- **Trabalhar e estudar:** nanobots, resumo de reuniões, anotações e Tutor.
+- **Trabalhar:** nanobots, resumo de reuniões e anotações.
 - **Cuidar do dia:** agenda, rotinas, receitas, treino e notícias.
 - **Casa e lazer:** ar-condicionado, luzes, música e modo jogo.
 
