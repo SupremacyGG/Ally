@@ -8,9 +8,9 @@
 &nbsp;
 <a href="https://github.com/SupremacyGG/Ally/releases/latest/download/Ally.Mobile.apk"><img src="https://img.shields.io/badge/BAIXAR_PARA_ANDROID-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar para Android" height="44"></a>
 
-<sub>Versão 1.3 · Windows 10 e 11 · Android 7 ou mais novo · PT, EN, ES e RU</sub>
+<sub>Versão 1.4 · Windows 10 e 11 · Android 7 ou mais novo · PT, EN, ES e RU</sub>
 
-**[Ally Dive](#ally-dive)** · **[Diferenciais](#o-que-o-ally-tem-de-diferente)** · **[Novidades](#novidades-da-13)** · **[Instalar](#instalar)** · **[Segurança](#segurança)** · **[Perguntas](#perguntas-frequentes)** · **[Direitos](#direitos-autorais)**
+**[Ally Dive](#ally-dive)** · **[Diferenciais](#o-que-o-ally-tem-de-diferente)** · **[Novidades](#novidades-da-14)** · **[Instalar](#instalar)** · **[Segurança](#segurança)** · **[Perguntas](#perguntas-frequentes)** · **[Direitos](#direitos-autorais)**
 
 </div>
 
@@ -114,13 +114,12 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 
 <br>
 
-## Novidades da 1.3
+## Novidades da 1.4
 
-- **Parar de vez:** Esc no PC ou um botão no celular encerram a tarefa.
-- **Mudar de ideia no meio:** mande outra mensagem pelo celular, e o Ally larga o que fazia e segue a nova.
-- **O programa certo:** se mais de um servir, ele mostra as opções e só abre o que você escolher.
-- **Conversa da ligação:** leia no celular o que foi dito, durante e logo depois da chamada.
-- **Trocar de celular:** leve os seus dados do aparelho antigo para o novo.
+- **Instalação mais curta:** menos etapas e três pedidos prontos para começar com um clique.
+- **Tudo configurado:** quem instala agora já abre com a IA e a voz da Supremacy do seu plano.
+- **App do celular por código:** aponte a câmera para o código no Ally Connect e baixe.
+- **Conectar o celular ficou mais claro:** se o PC não responder, o Ally explica o que conferir.
 
 [Ver o que chegou nas outras versões →](docs/NOVIDADES.md)
 

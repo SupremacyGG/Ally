@@ -4,6 +4,14 @@
 
 As notas completas e os arquivos de cada versão ficam em [Releases](https://github.com/SupremacyGG/Ally/releases).
 
+## 1.4
+
+- 🚀 **Instalação mais curta:** menos etapas, três pedidos prontos para começar e um tour que dá para pular.
+- ⚙️ **Tudo configurado:** instalações novas já abrem com a IA e a voz da Supremacy do seu plano.
+- 📱 **App do celular por código:** aponte a câmera para o código no Ally Connect e baixe o aplicativo.
+- 🔗 **Conectar o celular ao PC:** se o PC não responder ou a câmera estiver bloqueada, o Ally explica o que fazer.
+- 🔊 **Voz mais nova:** quem usa a voz da Supremacy passa sozinho para o modelo mais novo.
+
 ## 1.3
 
 - ✋ **Parar de vez, no PC e pelo celular:** Esc no PC ou um botão no celular encerram a tarefa, e dá para mandar outra mensagem no meio.
