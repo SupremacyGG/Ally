@@ -74,6 +74,8 @@ Abra uma sala privada no Ally para Windows, copie o código e aprove quem pode e
 
 A transmissão exige uma conta Supremacy. Cada PC envia vídeo diretamente aos espectadores. A qualidade depende da conexão e do desempenho dos dispositivos.
 
+Veja os instaladores no [pré-lançamento 1.4.5](https://github.com/SupremacyGG/Ally/releases/tag/v1.4.5). As salas novas dependem da atualização do servidor.
+
 <br>
 
 ## O que o Ally tem de diferente
