@@ -59,6 +59,23 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 
 <br>
 
+## Transmissão de tela no PC
+
+Abra uma sala privada no Ally para Windows, copie o código e aprove quem pode entrar. A sala aceita até **50 pessoas**. No Android, toque em **Transmissão** e digite o código para assistir.
+
+<div align="center">
+<img src="assets/ally-transmissao.gif" alt="Sala do Ally com oito telas, ajustes de qualidade, mixer de áudio e controle remoto" width="100%">
+<br><sub>Demonstração com dados de exemplo.</sub>
+</div>
+
+- **Escolha o que assistir.** A grade mostra quem está ao vivo. O vídeo começa quando você toca em **Assistir transmissão**.
+- **Compartilhe um monitor ou aplicativo.** Use **Leitura** para textos ou **Fluidez** para jogos. Ajuste o limite de envio e escolha quais aplicativos entram no mixer.
+- **Controle com permissão.** No PC, o dono da tela decide se libera o modo de jogo ou o controle total. Para encerrar o acesso, clique em **Revogar controle** ou pressione **Ctrl + Shift + F12**.
+
+A transmissão exige uma conta Supremacy. Cada PC envia vídeo diretamente aos espectadores. A qualidade depende da conexão e do desempenho dos dispositivos.
+
+<br>
+
 ## O que o Ally tem de diferente
 
 <table>
