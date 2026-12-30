@@ -61,6 +61,8 @@ O **Ally** é um assistente de IA que mora no topo da tela do seu PC e vai junto
 
 ## Transmissão de tela no PC
 
+<img src="assets/ally-convite.png" alt="Seis mascotes do Ally em frente a uma tela compartilhada" width="100%">
+
 Abra uma sala privada no Ally para Windows, copie o código e aprove quem pode entrar. A sala aceita até **50 pessoas**. No Android, toque em **Transmissão** e digite o código para assistir.
 
 <div align="center">
