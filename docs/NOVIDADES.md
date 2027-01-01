@@ -6,6 +6,8 @@ As notas completas e os arquivos de cada versão ficam em [Releases](https://git
 
 ## 1.4
 
+- 🌍 **Conectar o celular de qualquer lugar:** com **Fora de casa** ligado no PC, o código do Ally Connect funciona fora do Wi-Fi do PC. Precisa do PC na 1.4.16 e do Android na 1.4.5.
+- 🧠 **Cérebro no celular:** o mapa voltou a ter volume, cores por assunto e movimento leve.
 - 🚀 **Instalação mais curta:** menos etapas, três pedidos prontos para começar e um tour que dá para pular.
 - ⚙️ **Tudo configurado:** instalações novas já abrem com a IA e a voz da Supremacy do seu plano.
 - 📱 **App do celular por código:** aponte a câmera para o código no Ally Connect e baixe o aplicativo.

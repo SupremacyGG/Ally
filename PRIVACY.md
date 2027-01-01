@@ -91,9 +91,11 @@ Você pode, a qualquer momento:
 - **Ver e apagar** seus dados locais pelo próprio app;
 - **Revogar** a chave do Ally no painel do Jarvis;
 - **Desligar** permissões, integrações e estatísticas;
-- Pedir informações ou a exclusão dos dados guardados no servidor, pelo [Discord da Supremacy](https://supremacyhub.site).
+- Pedir informações ou a exclusão dos dados guardados no servidor.
 
 Tratamos os dados de acordo com a **Lei Geral de Proteção de Dados (LGPD — Lei 13.709/2018)**.
+
+A LGPD prevê direitos como acesso, correção e exclusão de dados e revogação do consentimento. Para exercer seus direitos ou tirar dúvidas sobre seus dados, escreva para <suporte@supremacyhub.site>.
 
 ## 8. Mudanças nesta política
 
