@@ -56,7 +56,7 @@ As **estatísticas anônimas vêm ligadas** em novas instalações do app de PC 
 
 ## 10. Mudanças e contato
 
-Estes termos podem ser atualizados em novas versões. Dúvidas, sugestões ou denúncias: [Discord da Supremacy](https://supremacyhub.site) ou [issues do repositório](https://github.com/SupremacyGG/Ally/issues).
+Estes termos podem ser atualizados em novas versões. Dúvidas, reclamações, solicitações, sugestões e denúncias podem ser enviadas para <suporte@supremacyhub.site>.
 
 Estes termos seguem as leis da República Federativa do Brasil.
 

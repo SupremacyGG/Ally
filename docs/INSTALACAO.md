@@ -58,7 +58,7 @@ O código igual mostra que o seu arquivo é o mesmo que está publicado aqui. El
 ## Ligar o celular ao PC
 
 1. No PC, abra **Configurações → Ally Connect** e clique em **Conectar meu celular**.
-2. No celular, abra **Meu PC** e leia o código, com os dois no mesmo Wi-Fi.
+2. No celular, abra **Meu PC** e leia o código, com os dois no mesmo Wi-Fi. Com **Fora de casa** ligado no PC, o celular pode estar em outra rede.
 3. Confira se o número é igual nas duas telas e clique em **Permitir**.
 
 Para ver e controlar a tela do PC pelo celular, ligue essa opção na mesma área do PC. Ela vem desligada.
