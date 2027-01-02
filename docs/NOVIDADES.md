@@ -6,6 +6,8 @@ As notas completas e os arquivos de cada versão ficam em [Releases](https://git
 
 ## 1.4
 
+- 🎮 **Controle remoto na transmissão:** quem controla sua tela pode jogar com o próprio controle de videogame (precisa do driver gratuito ViGEmBus no PC de quem transmite; jogos com antitrapaça podem recusar). Você corta o acesso com um botão ou Ctrl + Shift + F12.
+- 🪟 **Transmissão:** barra de atalhos, som automático, tela cheia e janela flutuante por cima de tudo. A primeira transmissão depois de abrir o Ally não cai mais.
 - 🛡️ **Ally Dive:** ensaio, modo privado, segundo plano e parada quando você mexe no mouse ou no teclado. Pedidos simples vão direto. A IA olhando a tela é do plano Gold para cima.
 - ✨ **Login e primeira abertura:** visual novo no PC e no celular.
 - 📺 **Transmissão de tela:** sem piscar preto, com um botão no topo para ocultar o Ally.
