@@ -6,6 +6,14 @@ As notas completas e os arquivos de cada versão ficam em [Releases](https://git
 
 ## 1.4
 
+- 🛡️ **Ally Dive:** ensaio, modo privado, segundo plano e parada quando você mexe no mouse ou no teclado. Pedidos simples vão direto. A IA olhando a tela é do plano Gold para cima.
+- ✨ **Login e primeira abertura:** visual novo no PC e no celular.
+- 📺 **Transmissão de tela:** sem piscar preto, com um botão no topo para ocultar o Ally.
+- 🍳 **Cozinha:** visual novo, receitas a pedido e despensa por foto.
+- 💰 **Economia:** peça para editar ou apagar um lançamento ou conta, com avisos de vencimento e de gasto fora do normal.
+- 🗂️ **Menu e ajustes:** menu lateral e ajustes do celular organizados por categorias.
+- 🤖 **Celular:** no plano Gold ou maior, o GPT 6 Luna é o modelo padrão da conversa.
+- 🔑 **Correções:** o login no PC volta a abrir o site, e o aviso do limite das tarefas automáticas ficou claro.
 - 🌍 **Conectar o celular de qualquer lugar:** com **Fora de casa** ligado no PC, o código do Ally Connect funciona fora do Wi-Fi do PC. Precisa do PC na 1.4.16 e do Android na 1.4.5.
 - 🧠 **Cérebro no celular:** o mapa voltou a ter volume, cores por assunto e movimento leve.
 - 🚀 **Instalação mais curta:** menos etapas, três pedidos prontos para começar e um tour que dá para pular.

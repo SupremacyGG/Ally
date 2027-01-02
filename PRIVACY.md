@@ -34,6 +34,7 @@ O que é de dinheiro e de saúde fica cifrado. **Atualizar o Ally não apaga nad
 | Você usa voz offline (Parakeet) | **Nada sai do PC** | — |
 | Você pede uma ação que precisa ver a tela | O provedor de IA escolhido | A captura de tela daquela ação |
 | Você abre a letra de uma música | Um serviço público de letras | O nome da música e do artista |
+| Toca algo no navegador, com a música na ilha ligada | **Nada sai do PC** | O Ally procura o título no histórico do próprio navegador para mostrar o ícone do site |
 | Você conecta uma integração (Spotify, Notion, GitHub…) | O serviço que você conectou | Só o necessário para a ação pedida |
 
 Capturas de tela **nunca** são enviadas em segundo plano: só quando você pede algo que depende delas.
