@@ -139,7 +139,7 @@ Veja os instaladores para Windows e Android no [release mais recente](https://gi
 
 - **Ally Dive mais seguro:** ensaio, modo privado, segundo plano e parada na hora quando você mexe no mouse ou no teclado. A IA olhando a tela é do plano Gold para cima.
 - **Entrada nova:** login e primeira abertura redesenhados no PC e no celular.
-- **Transmissão de tela:** sem piscar preto, com um botão para ocultar o Ally.
+- **Transmissão de tela:** quem controla pode usar o próprio controle de videogame, você corta o acesso com um atalho, e há um botão para ocultar o Ally.
 - **Cozinha e Economia:** receitas a pedido, despensa por foto e lançamentos editados ou apagados com um pedido.
 
 [Ver o que chegou nas outras versões →](docs/NOVIDADES.md)
